@@ -22,3 +22,6 @@ Theme-aware LinkedIn mark: original vector geometry retained, removed white back
 
 ## Owner-approved workspace layout
 Owner approved visual reference: centered Comfortaa hero, branded header with real avatar, icon-led compact stats, aligned two-column builder and how-it-works timeline, explicit title-only global action, footer status. Zain RTL and light mode retained; single column under 820px, mobile actions stack. Original dataset, core and existing UI JavaScript unchanged; 888 core assertions passed, static element references and syntax verified. No actual browser screenshot comparison or authenticated LinkedIn tests in this environment. The approved visual is a guide, not a pixel-perfect asset.
+
+
+Current data: v1.1.1 sanitized frontend projection. Read data/releases/v1.1.1/AUDIT.md. UI unchanged. Raw archive remains offline.

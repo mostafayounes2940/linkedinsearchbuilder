@@ -1,0 +1,250 @@
+[
+  {
+    "company": "co_1eff8bc83a132db3",
+    "category": "main_contractors",
+    "subs": [
+      "main_contractors__building_construction_contractors",
+      "main_contractors__industrial_construction_contractors",
+      "main_contractors__design_and_build_contractors"
+    ],
+    "source": "https://www.groupamana.com/construct/",
+    "note": "Construction and industrial project delivery, UAE project portfolio.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_735e8ff73867da2b",
+    "category": "main_contractors",
+    "subs": [
+      "main_contractors__building_construction_contractors"
+    ],
+    "source": "https://www.laingorourke.com/company/our-businesses/laing-orourke-middle-east/",
+    "note": "Official UAE main contracting services.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_cf4e0b5051f85c12",
+    "category": "main_contractors",
+    "subs": [
+      "main_contractors__building_construction_contractors",
+      "main_contractors__commercial_construction_contractors"
+    ],
+    "source": "https://www.mclarengroup.com/international",
+    "note": "UAE construction operations and project delivery.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_91e673668fb1f021",
+    "category": "main_contractors",
+    "subs": [
+      "main_contractors__building_construction_contractors"
+    ],
+    "source": "https://thecondorgroup.com/projects-uae/",
+    "note": "UAE contracting and completed projects.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_e7b890a50051d250",
+    "category": "mep",
+    "subs": [
+      "mep__integrated_electromechanical_contractors",
+      "mep__data_center_mep_contractors"
+    ],
+    "source": "https://laithllc.com/",
+    "note": "UAE MEP and EPC contracting, mission-critical work.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_bdad416b81bf4b0b",
+    "category": "mep",
+    "subs": [
+      "mep__mechanical_contractors",
+      "mep__electrical_contractors",
+      "mep__data_center_mep_contractors"
+    ],
+    "source": "https://ae.linkedin.com/jobs/view/mechanical-project-engineer-%E2%80%93-intermediate-level-at-jones-engineering-4363817338",
+    "note": "Dubai employer vacancy confirms mechanical/electrical divisions and mission critical projects.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_a89faf15c6c1f244",
+    "category": "main_contractors",
+    "subs": [
+      "main_contractors__building_construction_contractors"
+    ],
+    "source": "https://www.alfuttaim.com/en/our-brands/al-futtaim-contracting/",
+    "note": "UAE contracting construction division.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_a89faf15c6c1f244",
+    "category": "mep",
+    "subs": [
+      "mep__integrated_electromechanical_contractors"
+    ],
+    "source": "https://www.middleeastcompanies.com/uae/dubai/mep-contractors/",
+    "note": "Same contracting group listed for UAE MEP services.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_a89faf15c6c1f244",
+    "category": "fm",
+    "subs": [
+      "fm__integrated_facilities_management"
+    ],
+    "source": "https://afet.com/",
+    "note": "Contracting group directly advertises UAE facilities management.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_beefed3e0a6bf7be",
+    "category": "consultants",
+    "subs": [
+      "consultants__project_management_consultants",
+      "consultants__programme_management",
+      "consultants__cost_consultancy"
+    ],
+    "source": "https://www.turnerandtownsend.com/en-us/global-reach/united-arab-emirates/",
+    "note": "Official UAE project leadership and commercial consultancy; UK government profile corroborates cost and programme management.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_e2c890047be62049",
+    "category": "consultants",
+    "subs": [
+      "consultants__testing_and_commissioning"
+    ],
+    "source": "https://core-group.me/",
+    "note": "MEP consultancy and commissioning; not classified as an installation contractor.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_5750a0791f0b64d0",
+    "category": "plumbing",
+    "subs": [
+      "plumbing__pipes_and_fittings",
+      "plumbing__drainage_systems",
+      "plumbing__plumbing_valves",
+      "plumbing__plumbing_controls_and_accessories",
+      "plumbing__distributors_and_authorized_dealers"
+    ],
+    "source": "https://www.dutcotennant.com/category/mep-supplies",
+    "note": "UAE plumbing valves, pipes, drainage and controls.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_5750a0791f0b64d0",
+    "category": "hvac",
+    "subs": [
+      "hvac__hydronic_valves",
+      "hvac__hvac_distributors"
+    ],
+    "source": "https://www.dutcotennant.com/category/mep-supplies",
+    "note": "HVAC valves and equipment supply.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_5750a0791f0b64d0",
+    "category": "district_energy",
+    "subs": [
+      "district_energy__pump_and_hydronic_systems",
+      "district_energy__utility_metering"
+    ],
+    "source": "https://www.dutcotennant.com/category/mep-supplies",
+    "note": "District cooling solutions, valves and BTU metering.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_14b4fd6de7b2b7f1",
+    "category": "plumbing",
+    "subs": [
+      "plumbing__water_pumps_and_booster_systems"
+    ],
+    "source": "https://www.grundfos.com/ae/about-us/grundfos-in-uae",
+    "note": "UAE water pump supplier; local market official page.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_3d9f540f60e9b800",
+    "category": "plumbing",
+    "subs": [
+      "plumbing__water_pumps_and_booster_systems",
+      "plumbing__water_treatment",
+      "plumbing__sewage_and_wastewater_systems"
+    ],
+    "source": "https://www.xylem.com/en-ae/products--services/",
+    "note": "UAE water/wastewater and pump portfolio.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_3d9f540f60e9b800",
+    "category": "hvac",
+    "subs": [
+      "hvac__pumps",
+      "hvac__hydronic_valves",
+      "hvac__heat_exchangers"
+    ],
+    "source": "https://www.xylem.com/en-ae/brand/bell-gossett/contact-us/",
+    "note": "Hydronic HVAC pumps, valves and heat exchangers.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_be7062d3cf37c005",
+    "category": "hvac",
+    "subs": [
+      "hvac__chillers",
+      "hvac__ahus_and_fahus",
+      "hvac__bms"
+    ],
+    "source": "https://me.johnsoncontrols.com/media-center/news/press-release/2025/04/7/johnson-controls-expands-york-yvam-chiller-availability-in-the-middle-east",
+    "note": "Dubai release confirms chillers, AHUs and building automation.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  },
+  {
+    "company": "co_0e034e015267b48e",
+    "category": "hvac",
+    "subs": [
+      "hvac__cooling_towers_and_dry_coolers"
+    ],
+    "source": "https://www.evapco.com/contact-evapco",
+    "note": "Official Dubai office of cooling equipment manufacturer; cooling tower business corroborated by regional page.",
+    "checked": "2026-12-08",
+    "kind": "new_membership",
+    "id_provenance": "Manus v1.1.0 (not independently reverified live)"
+  }
+]
