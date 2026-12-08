@@ -31,7 +31,7 @@ function init(d){
  $("name-size").onchange=renderNameLinks;
  $("copy-all-searches").onclick=async()=>{const q=query(),ids=idsFor(d,selected);if(!q)return;const links=nameSearches(d,selected,q,Number($("name-size").value));const text=[...(ids.length?[buildUrl(q,ids)]:[]),...links.map(x=>x.url)].join("\n");if(!text)return;try{await navigator.clipboard.writeText(text);$("feedback").textContent=tr("All individual links copied.","تم نسخ كل الروابط المنفردة.");}catch{$("feedback").textContent=tr("Clipboard unavailable; open or copy links individually.","النسخ غير متاح؛ افتح الروابط أو انسخها منفردة.");}};
  function sync(){
- $("version").textContent=tr("Research preview","نسخة تجريبية")+" · UI 1.5.0 / data "+d.version+" · "+d.updated;
+ $("version").textContent=tr("Research preview","نسخة تجريبية")+" · UI 1.5.1 / data "+d.version+" · "+d.updated;
  $("sector-name").textContent=categoryName(d.categories.find(c=>c.id===sector.value));custom.hidden=title.value!=="custom";
  const ids=idsFor(d,selected),total=companySet(d,sector.value).size,names=d.companies.filter(c=>selected.has(c.id)&&c.searchMode==="NAME_KEYWORD").length;
  $("count").textContent=tr(selected.size+" of "+total+" selected · "+(selected.size-names)+" exact / "+names+" by name","تم تحديد "+selected.size+" من "+total+" · "+(selected.size-names)+" بالمعرف / "+names+" بالاسم");

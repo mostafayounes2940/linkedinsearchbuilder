@@ -41,3 +41,6 @@ Recover 19 distinct companies from nonproduction entity evidence and confirm UAE
 
 ## UI v1.5.0 — unified search plan and workspace polish (data v1.4.0)
 Primary actions cover every selected company: exact-only opens/copies native LinkedIn URL, mixed or name-only shows one complete search plan and copies a portable version-bound URL. Name/ID links stay separate; manual navigation, no automatic tab burst. Compact selection encoding uses included or excluded stable IDs, validates title/sector/database version and fails closed. Consistent surface radii and spacing, centered CSS chevrons, profile text-only hover, shared card hover and footer alignment. Data unchanged (844 records, 485 exact-ID, 359 name-only). 894 + 1048 + 574 + 133 JavaScript assertions executed, static element references, UI syntax and embedded dataset verified. Actual visual and authenticated LinkedIn tests outstanding.
+
+## UI v1.5.1 — card motion
+Add desktop hover lift (stats 5px, workspace 3px), subtle entrance motion and button lift, with reduced-motion override and no movement while builder dropdown is expanded. No dataset, search core or company categorization change. 2,649 core assertions re-executed; generated HTML data equality and UI syntax checked. Visual browser test not performed.
