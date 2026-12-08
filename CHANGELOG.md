@@ -1,11 +1,11 @@
 # Changelog
 
 ## 2026-12-08 — repository bootstrap
-- Record project purpose, accepted UX and working URL design.
-- Record Manus v1.0.0 baseline and Phase 2 research requirements.
-- Establish AGENTS.md, Claude and Copilot instructions and research archive layout.
-- Preserve historical prototype leads for independent verification.
-- No website or deployment changes. No newly verified IDs or signed-in test claims. Original file upload status tracked separately.
+- Document purpose, accepted UX, working URL design, Manus v1.0.0 baseline and Phase 2 requirements.
+- Add AGENTS.md, CLAUDE.md, Copilot instructions, research archive conventions, 141 historical company-sector leads for independent reconciliation.
+- Preserve exact original Manus production JSON, market report and integration guide; compare Git blob hashes to owner attachments, store SHA-256 manifest for all five originals.
+- JSON parses: 217 companies, 218 entities, 223 memberships. Original ZIP and XLSX binary import remains pending.
+- Add owner signed-in testing protocol. No new independently verified IDs, deployment, website implementation or signed-in test claims.
 
 ## Manus v1.0.0 — 2026-11-30 (reported)
 217 verified companies / 218 IDs / 223 memberships. 1,473 master records. Target not reached; signed-in capacity not tested. Phase 2 pending.

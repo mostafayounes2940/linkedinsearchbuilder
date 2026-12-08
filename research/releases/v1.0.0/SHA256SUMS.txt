@@ -1,0 +1,7 @@
+# Original Manus v1.0.0 attachment SHA-256 checksums (2026-12-08)
+# Run sha256sum -c ../SHA256SUMS.txt from original/ after all five originals are present.
+a1d3fd8b8ed57c9e3720234d855905e000583a3e77fa38b403890353107baddf  UAE_LINKEDIN_SEARCH_DATABASE_FINAL.zip
+eff7b6511dce8d1824fcc72b92620ea12d43139c6b8240095f4aa107c536df02  UAE_Company_Master_Database.xlsx
+4b5bdbdceebbf8ae18e31c92f6aab1fda5f56110a02c3e82c1cc38334e0b7e10  linkedin_search_database.json
+663e5adc3de7982bdb2f228fe1256c755ee0a4718987f154314c1d3286a651dc  Platform-independent integration guide.md
+14a1ae3e801e5df65e33b94d9e60a2980194f509849cb1d33373db0cc5194c56  UAE LinkedIn Search Database — market research report.md
