@@ -18,3 +18,6 @@ Comfortaa/Zain, dark cyan/blue visual system, light theme, responsive custom pic
 
 ## 2026-12-08 — compact bilingual UI
 Unified width, reduced vertical spacing, removed Free Professional Tools, added owner-provided cropped avatar and LinkedIn brand mark, English/Arabic switch, RTL, four-step guide. No data or URL core changes. 888 core assertions passed; UI syntax parsed.
+
+## 2026-12-08 — logo and usability polish
+Theme-aware LinkedIn mark: original vector geometry retained, removed white backing, neutral blue-grey on dark and LinkedIn blue on light; compact low-contrast tile. Minor text contrast/readability and mobile touch-target refinements. Clear stale copy confirmation when generated URL changes. Original data, profile image/link and search core preserved. 888 core assertions passed; UI JavaScript parses. Actual browser visual and signed-in LinkedIn tests not run.

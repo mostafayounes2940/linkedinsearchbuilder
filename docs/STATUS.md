@@ -38,3 +38,6 @@ Owner requested a standalone HTML preview while research continues. index.html n
 
 ## Public preview UI
 GitHub Pages enabled by owner. Compact bilingual redesign committed; research v1.0.0 remains incomplete. No change to verification counts. Browser and profile destination validation outstanding.
+
+## Logo refinement
+Theme-aware LinkedIn mark: original vector geometry retained, removed white backing, neutral blue-grey on dark and LinkedIn blue on light; compact low-contrast tile. Minor text contrast/readability and mobile touch-target refinements. Clear stale copy confirmation when generated URL changes. Original data, profile image/link and search core preserved. 888 core assertions passed; UI JavaScript parses. Actual browser visual and signed-in LinkedIn tests not run.
