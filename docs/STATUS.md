@@ -94,3 +94,6 @@ Unique companies 485, unique numeric IDs 486, sector memberships 521. 684 job ti
 
 ## v1.3.0 expansion branch
 485 unique companies, 486 inherited IDs, 539 sector memberships (18 new, including five MEP). 894 existing + 1048 expansion assertions passed in JS isolate. No new ID verified; 8 MEP candidates pending. Original v1.1.0 ZIP/backlog unavailable in this session. See [audit](../data/releases/v1.3.0/AUDIT.md). Browser and signed-in LinkedIn tests outstanding; main unchanged.
+
+## v1.4.0 — owner-authorized mixed coverage PR
+844 total records (485 exact-ID, 359 directory-listed name-only), 939 memberships, 684 titles, 273 subcategories. All 11 sectors expanded in this pass. MEP 100 (17 exact-ID, 83 name-only). No new IDs verified; full Manus backlog unavailable. Name search is approximate and separately labeled. 2,534 assertions executed in JS isolate, UI syntax and generated data equality passed; no signed-in or interactive visual tests. Main unchanged. See [audit](../data/releases/v1.4.0/AUDIT.md).

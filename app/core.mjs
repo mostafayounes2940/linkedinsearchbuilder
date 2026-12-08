@@ -34,4 +34,21 @@ function runExpansionTests(d,baseline){
  return n;
 }
 
-export {project,companySet,idsFor,buildUrl,runTests,buildBatches,runExpansionTests};
+
+function nameSearches(d,selected,q,size=1){
+ if(!Number.isSafeInteger(size)||size<1||size>3)throw Error("Invalid name batch size");
+ if(typeof q!=="string"||!q.trim())return [];
+ const names=d.companies.filter(c=>selected.has(c.id)&&c.searchMode==="NAME_KEYWORD"&&c.ids.length===0);
+ const out=[];
+ for(let i=0;i<names.length;i+=size){const group=names.slice(i,i+size);const terms=group.map(c=>'"'+c.name.replace(/"/g,"").trim()+'"');const query="("+q+") AND ("+terms.join(" OR ")+")";out.push({companies:group.map(c=>c.id),names:group.map(c=>c.name),url:buildUrl(query,[],true)});}
+ return out;
+}
+function runNameTests(d,baseline){
+ let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};const q='"Estimation Manager" OR "Tender Manager"';
+ for(const c of baseline.companies)ok(JSON.stringify(d.companies.find(x=>x.id===c.id))===JSON.stringify(c),"old company unchanged");
+ ok(d.companies.filter(c=>c.searchMode==="NAME_KEYWORD").every(c=>c.ids.length===0&&c.directoryListed===true),"no guessed IDs");
+ for(const cat of d.categories){const all=companySet(d,cat.id),exact=idsFor(d,all),previous=idsFor(baseline,companySet(baseline,cat.id));ok(JSON.stringify(exact)===JSON.stringify(previous),"exact URL unchanged");const expected=d.companies.filter(c=>all.has(c.id)&&c.searchMode==="NAME_KEYWORD").map(c=>c.id);for(const size of [1,2,3]){const links=nameSearches(d,all,q,size);ok(JSON.stringify(links.flatMap(x=>x.companies))===JSON.stringify(expected),"name coverage");ok(links.every(x=>x.companies.length<=size&&!x.url.includes("currentCompany")&&decodeURIComponent(x.url).includes(q)),"name URL isolation");}ok(nameSearches(d,new Set(),q).length===0,"empty selection");}
+ return n;
+}
+
+export {project,companySet,idsFor,buildUrl,runTests,buildBatches,runExpansionTests,nameSearches,runNameTests};

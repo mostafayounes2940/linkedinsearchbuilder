@@ -28,3 +28,6 @@ This repository is the shared project handoff, not an always-running agent. Futu
 
 ## v1.3.0 expansion branch
 18 additional evidenced sector memberships and optional manual lossless search batches. See [audit](data/releases/v1.3.0/AUDIT.md). No new unique IDs; authenticated validation outstanding. Main remains unchanged until reviewed.
+
+## V1.4.0 mixed coverage — expansion PR
+844 total company records: 485 inherited exact-ID companies, 359 directory-listed names without confirmed IDs; 939 sector memberships, all 11 sectors expanded. Name-only keyword searches separate from exact filters. See [audit](data/releases/v1.4.0/AUDIT.md). Main deployment unchanged; real LinkedIn/browser testing outstanding.

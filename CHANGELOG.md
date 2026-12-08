@@ -35,3 +35,6 @@ Recover 19 distinct companies from nonproduction entity evidence and confirm UAE
 
 ## 2026-12-08 — v1.3.0 expansion branch
 18 evidenced sector additions, optional manual lossless batch links, unchanged company IDs and taxonomy; no new numeric IDs. See release audit. Main unchanged pending review.
+
+## 2026-12-08 — v1.4.0 mixed coverage branch
+359 new directory-listed names, 400 new memberships; total 844 company records and 939 memberships, including 100 MEP entries (17 exact-ID and 83 name-only). 485 exact-ID companies retained. Separate name keyword links and copy-all action, all selected by default; exact search unchanged. 2,534 JS assertions passed; UI syntax and embedded data checks passed; browser/signed-in tests outstanding. No new numeric IDs verified. Source sampling, not exhaustive.
