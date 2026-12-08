@@ -57,7 +57,7 @@ mountPicker(title,true);mountPicker(sector,false);
  const visits=$("visits-image"),fallback=$("visits-fallback");
  if(location.protocol==="https:"&&location.hostname==="mostafayounes2940.github.io"){
  visits.onload=()=>{visits.hidden=false;fallback.hidden=true;};visits.onerror=()=>{visits.hidden=true;fallback.hidden=false;fallback.textContent="—";};
- visits.src="https://hits.sh/mostafayounes2940.github.io/linkedinsearchbuilder.svg?view=total&style=flat-square&label=Views&color=334155&labelColor=475569";
+ visits.src="https://hits.sh/mostafayounes2940.github.io/linkedinsearchbuilder/public-launch-20261208.svg?view=total&style=flat-square&label=%E2%80%8B&color=transparent&labelColor=transparent";
  }
  for(const card of document.querySelectorAll(".stat,.builder,.how")){card.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"||e.pointerType==="pen")card.classList.add("motion-hover");});card.addEventListener("pointerleave",()=>card.classList.remove("motion-hover"));card.addEventListener("pointercancel",()=>card.classList.remove("motion-hover"));}
 const theme=$("theme");let mode="dark";try{mode=localStorage.getItem("lsb-theme")==="light"?"light":"dark";}catch{}function setTheme(){document.documentElement.dataset.theme=mode;theme.textContent=mode==="dark"?"☼":"☾";theme.setAttribute("aria-label",mode==="dark"?tr("Switch to light theme","التبديل للوضع الفاتح"):tr("Switch to dark theme","التبديل للوضع الداكن"));}theme.onclick=()=>{mode=mode==="dark"?"light":"dark";try{localStorage.setItem("lsb-theme",mode);}catch{}setTheme();};setTheme();
