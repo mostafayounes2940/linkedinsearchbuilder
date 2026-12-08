@@ -23,6 +23,8 @@ try{
   check(await page.locator('html').getAttribute('lang')===language,'language');
   check(await page.locator('#runtime-error').isHidden(),'no initialization error');
   check(await page.locator('.builder').isVisible(),'builder visible');
+  check(await page.locator('.how .steps li').count()===5,'five guide steps');
+  check(await page.locator('.how-note').isVisible(),'batch explanation visible');
   check(await page.locator('.builder').evaluate(e=>getComputedStyle(e).opacity)==='1','visible opacity');
   check(await page.locator('.batch-open').first().getAttribute('href').then(x=>x?.startsWith('https://www.linkedin.com/search/results/people/')),'direct LinkedIn URL');
   check(await page.locator('.batch-open').first().getAttribute('target')==='_blank','opens new tab');
