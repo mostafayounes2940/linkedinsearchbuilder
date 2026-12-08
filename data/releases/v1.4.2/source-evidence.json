@@ -1,0 +1,929 @@
+[
+  {
+    "company": "nm_macinsgroup",
+    "name": "Macins Group",
+    "sector": "mep",
+    "subcategory": "mep__integrated_electromechanical_contractors",
+    "source": "https://qsmind.app/en/dir/uae/dubai/mep",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_powerpluselectricalcontracting",
+    "name": "Power Plus Electrical Contracting",
+    "sector": "mep",
+    "subcategory": "mep__integrated_electromechanical_contractors",
+    "source": "https://qsmind.app/en/dir/uae/dubai/mep",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_tornadogeneralcontracting",
+    "name": "Tornado General Contracting",
+    "sector": "mep",
+    "subcategory": "mep__integrated_electromechanical_contractors",
+    "source": "https://qsmind.app/en/dir/uae/dubai/mep",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_unitedgulfengineeringservicesandcontracting",
+    "name": "United Gulf Engineering Services & Contracting",
+    "sector": "mep",
+    "subcategory": "mep__integrated_electromechanical_contractors",
+    "source": "https://qsmind.app/en/dir/uae/dubai/mep",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alamalelectromechanical",
+    "name": "Al Amal Electromechanical",
+    "sector": "mep",
+    "subcategory": "mep__integrated_electromechanical_contractors",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_emacelectromechanical",
+    "name": "EMAC Electromechanical",
+    "sector": "mep",
+    "subcategory": "mep__integrated_electromechanical_contractors",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_emtelectromechanicalworks",
+    "name": "EMT Electromechanical Works",
+    "sector": "mep",
+    "subcategory": "mep__integrated_electromechanical_contractors",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_fibrexgroup",
+    "name": "Fibrex Group",
+    "sector": "mep",
+    "subcategory": "mep__integrated_electromechanical_contractors",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alkhaleejiahelectromechanicalcontracting",
+    "name": "Al Khaleejiah Electromechanical Contracting",
+    "sector": "mep",
+    "subcategory": "mep__electrical_contractors",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alnuaimigroup",
+    "name": "Al Nuaimi Group",
+    "sector": "mep",
+    "subcategory": "mep__electrical_contractors",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_carrierelectromechanicalcontracting",
+    "name": "Carrier Electromechanical Contracting",
+    "sector": "mep",
+    "subcategory": "mep__electrical_contractors",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_deltaelectricalsanitarycontractingandsafetyequipment",
+    "name": "Delta Electrical Sanitary Contracting and Safety Equipment",
+    "sector": "mep",
+    "subcategory": "mep__electrical_contractors",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_dynamoelectromechanical",
+    "name": "Dynamo Electromechanical",
+    "sector": "mep",
+    "subcategory": "mep__electrical_contractors",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_albastiandmuktha",
+    "name": "Al Basti & Muktha",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_almohanadelectromechanicalcontractors",
+    "name": "Al Mohanad Electro-Mechanical Contractors",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_almurjanelectricalinstallations",
+    "name": "Al Murjan Electrical Installations",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alzahriahelectromechanicalcontracting",
+    "name": "Al Zahriah Electro Mechanical Contracting",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_arkanengineeringservices",
+    "name": "Arkan Engineering Services",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_bluebirdelectromechanicalcontracting",
+    "name": "Blue Bird Electromechanical Contracting",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_cablecureelectromechanicalworks",
+    "name": "Cable Cure Electromechanical Works",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_drakeandscullinternational",
+    "name": "Drake & Scull International",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_etamep",
+    "name": "ETA MEP",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_hamdaelectromechanicalcontracting",
+    "name": "Hamda Electromechanical Contracting",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_plutoelectromechcontracting",
+    "name": "Pluto Electro-Mech Contracting",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_proconnecttechnicalservices",
+    "name": "Proconnect Technical Services",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_royalblueelectromechanicalcontracting",
+    "name": "Royal Blue Electromechanical Contracting",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_southcontrolelectromechanical",
+    "name": "South Control Electromechanical",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_voltas",
+    "name": "Voltas",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_zephyrelectromechanicalservices",
+    "name": "Zephyr Electromechanical Services",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alhadeermarineandtechnicalservicesgroupofcompanies",
+    "name": "Al Hadeer Marine & Technical Services Group of Companies",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/2/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_daviesgroup",
+    "name": "Davies Group",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/2/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_ruknalshahadtechnicalservices",
+    "name": "Rukn Alshahad Technical Services",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/2/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_snapfixnowfmc",
+    "name": "SnapFixNow FMC",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/2/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_voltronixcontracting",
+    "name": "Voltronix Contracting",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/3/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_yanexprimetechnicalservices",
+    "name": "YANEX PRIME TECHNICAL SERVICES",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/3/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_abrajelectromechanicalworks",
+    "name": "ABRAJ ELECTROMECHANICAL WORKS",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/3/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_absolutemiddleeastelectromechanical",
+    "name": "ABSOLUTE MIDDLE EAST ELECTRO MECHANICAL",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/3/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_adamstarelectromechanicalworks",
+    "name": "ADAM STAR ELECTROMECHANICAL WORKS",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/3/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_agmelectromechanical",
+    "name": "AGM ELECTROMECHANICAL",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/3/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_beirutelectromechanicalservices",
+    "name": "Beirut Electromechanical Services",
+    "sector": "mep",
+    "subcategory": null,
+    "source": "https://www.middleeastcompanies.com/uae/dubai/mep-contractors/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_fibrexgroup",
+    "name": "Fibrex Group",
+    "sector": "main_contractors",
+    "subcategory": null,
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alnuaimigroup",
+    "name": "Al Nuaimi Group",
+    "sector": "main_contractors",
+    "subcategory": null,
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_caprioleconstruction",
+    "name": "Capriole Construction",
+    "sector": "main_contractors",
+    "subcategory": null,
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_electronbuildingcontracting",
+    "name": "Electron Building Contracting",
+    "sector": "main_contractors",
+    "subcategory": null,
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_albastiandmuktha",
+    "name": "Al Basti & Muktha",
+    "sector": "main_contractors",
+    "subcategory": null,
+    "source": "https://uaepropertymarket.org/categories/best-mep-contractors-dubai.html",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_voltronixcontracting",
+    "name": "Voltronix Contracting",
+    "sector": "main_contractors",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/3/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alhadeermarineandtechnicalservicesgroupofcompanies",
+    "name": "Al Hadeer Marine & Technical Services Group of Companies",
+    "sector": "fm",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/2/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_snapfixnowfmc",
+    "name": "SnapFixNow FMC",
+    "sector": "fm",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/2/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_yanexprimetechnicalservices",
+    "name": "YANEX PRIME TECHNICAL SERVICES",
+    "sector": "fm",
+    "subcategory": null,
+    "source": "https://uaecsd.com/directory-category/contractors-electro-mechanical/page/3/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_tornadogeneralcontracting",
+    "name": "Tornado General Contracting",
+    "sector": "district_energy",
+    "subcategory": null,
+    "source": "https://qsmind.app/en/dir/uae/dubai/mep",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_emtelectromechanicalworks",
+    "name": "EMT Electromechanical Works",
+    "sector": "fire",
+    "subcategory": null,
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alamalelectromechanical",
+    "name": "Al Amal Electromechanical",
+    "sector": "fire",
+    "subcategory": null,
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_careaairconditioningservices",
+    "name": "Carea Air Conditioning Services",
+    "sector": "hvac",
+    "subcategory": null,
+    "source": "https://www.middleeastcompanies.com/uae/dubai/mep-contractors/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_grpindustries",
+    "name": "GRP Industries FZC",
+    "sector": "electrical",
+    "subcategory": "electrical__1",
+    "source": "https://www.importfromdubai.com/suppliers/switchgear",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_eltechswitchgear",
+    "name": "ELTECH Switchgear FZC",
+    "sector": "electrical",
+    "subcategory": "electrical__1",
+    "source": "https://www.importfromdubai.com/suppliers/switchgear",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alrebouelectswitchgearassembly",
+    "name": "Al Rebou Elect. Switchgear Assembly",
+    "sector": "electrical",
+    "subcategory": "electrical__1",
+    "source": "https://www.importfromdubai.com/suppliers/switchgear",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_safetyelectricalgroupseg",
+    "name": "Safety Electrical Group (SEG)",
+    "sector": "electrical",
+    "subcategory": "electrical__1",
+    "source": "https://www.importfromdubai.com/suppliers/switchgear",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_saspowerindustries",
+    "name": "SAS Power Industries FZE",
+    "sector": "electrical",
+    "subcategory": "electrical__1",
+    "source": "https://www.importfromdubai.com/suppliers/switchgear",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_binghalibengineeringenterprises",
+    "name": "Binghalib Engineering Enterprises",
+    "sector": "electrical",
+    "subcategory": "electrical__3",
+    "source": "https://www.importfromdubai.com/suppliers/switchgear",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_ahujaelectricals",
+    "name": "Ahuja Electricals",
+    "sector": "electrical",
+    "subcategory": "electrical__3",
+    "source": "https://www.importfromdubai.com/suppliers/switchgear",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_prakashtradingptc",
+    "name": "Prakash Trading Co. (PTC)",
+    "sector": "electrical",
+    "subcategory": "electrical__3",
+    "source": "https://www.importfromdubai.com/suppliers/switchgear",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_5750a0791f0b64d0",
+    "name": "Dutco Tennant LLC",
+    "sector": "electrical",
+    "subcategory": "electrical__3",
+    "source": "https://www.importfromdubai.com/suppliers/switchgear",
+    "status": "EXISTING_ID_NEW_CLASSIFICATION",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_emiratestransformerandswitchgear",
+    "name": "Emirates Transformer & Switchgear Ltd",
+    "sector": "electrical",
+    "subcategory": "electrical__2",
+    "source": "https://www.importfromdubai.com/suppliers/switchgear",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_abdullahassanswitchgearindustry",
+    "name": "Abdulla Hassan Switchgear Industry",
+    "sector": "electrical",
+    "subcategory": "electrical__1",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_almisbahalsehriswitchgearandelectrical",
+    "name": "Al Misbah Al Sehri Switchgear & Electrical",
+    "sector": "electrical",
+    "subcategory": "electrical__1",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alamalelectromechanical",
+    "name": "Al Amal Electromechanical",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alkhaleejiahelectromechanicalcontracting",
+    "name": "Al Khaleejiah Electromechanical Contracting",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alnuaimigroup",
+    "name": "Al Nuaimi Group",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_dee9b87878cf229f",
+    "name": "Al Shirawi Electrical & Mechanical Engineering Company",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "EXISTING_ID_NEW_CLASSIFICATION",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_a89faf15c6c1f244",
+    "name": "Al-Futtaim Contracting",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "EXISTING_ID_NEW_CLASSIFICATION",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alignelectromechanicalwork",
+    "name": "ALIGN Electromechanical Work",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_923f0bd6ef8a7149",
+    "name": "BK Gulf",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "EXISTING_ID_NEW_CLASSIFICATION",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_caprioleconstruction",
+    "name": "Capriole Construction",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_carrierelectromechanicalcontracting",
+    "name": "Carrier Electromechanical Contracting",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_1de946892346d4fc",
+    "name": "Danway LLC",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "EXISTING_ID_NEW_CLASSIFICATION",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_deltaelectricalsanitarycontractingandsafetyequipment",
+    "name": "Delta Electrical Sanitary Contracting and Safety Equipment",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_dynamoelectromechanical",
+    "name": "Dynamo Electromechanical",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_elemechtechnicalservices",
+    "name": "ELE.MECH Technical Services",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_electronbuildingcontracting",
+    "name": "Electron Building Contracting",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_emacelectromechanical",
+    "name": "EMAC Electromechanical",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_emtelectromechanicalworks",
+    "name": "EMT Electromechanical Works",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_fawaztradingandengineeringservices",
+    "name": "FAWAZ Trading & Engineering Services",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_fibrexgroup",
+    "name": "Fibrex Group",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_687e5709541d1b64",
+    "name": "Khansaheb Civil Engineering",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "EXISTING_ID_NEW_CLASSIFICATION",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_macinsgroup",
+    "name": "Macins Group",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_fakhrielectandsanitarytrading",
+    "name": "Fakhri Elect & Sanitary Trading",
+    "sector": "electrical",
+    "subcategory": "electrical__3",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_aspirecontrolsandsolutions",
+    "name": "Aspire Controls and Solutions",
+    "sector": "bms",
+    "subcategory": "bms__0",
+    "source": "https://www.middleeastcompanies.com/uae/dubai/mep-contractors/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_dots",
+    "name": "Dots",
+    "sector": "bms",
+    "subcategory": "bms__0",
+    "source": "https://www.middleeastcompanies.com/uae/dubai/mep-contractors/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_drakken",
+    "name": "Drakken",
+    "sector": "bms",
+    "subcategory": "bms__2",
+    "source": "https://www.middleeastcompanies.com/uae/dubai/mep-contractors/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_jomeengineering",
+    "name": "JOME Engineering",
+    "sector": "bms",
+    "subcategory": "bms__2",
+    "source": "https://qsmind.app/en/dir/uae?c=dubai&d=electrical",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_drakken",
+    "name": "Drakken",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://www.middleeastcompanies.com/uae/dubai/mep-contractors/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_almurjangroup",
+    "name": "Al Murjan Group",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://www.middleeastcompanies.com/uae/dubai/mep-contractors/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alsahraaadvancedecs",
+    "name": "Al Sahraa Advanced ECS",
+    "sector": "electrical",
+    "subcategory": "electrical__0",
+    "source": "https://www.middleeastcompanies.com/uae/dubai/mep-contractors/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_careaairconditioningservices",
+    "name": "Carea Air Conditioning Services",
+    "sector": "oil_gas",
+    "subcategory": null,
+    "source": "https://www.middleeastcompanies.com/uae/dubai/mep-contractors/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_41d62c2d6e3c3ae0",
+    "name": "MENASCO",
+    "sector": "testing",
+    "subcategory": "testing__0",
+    "source": "data/releases/v1.4.1/frontend.json",
+    "status": "INHERITED_SUBCATEGORY",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_cd69ab3095a7dc75",
+    "name": "EIWAA Marine Services (UAE-Dubai I Abudhabi I Fujairah, Sharjah I Saudi Arabia I Angola)",
+    "sector": "testing",
+    "subcategory": "testing__0",
+    "source": "data/releases/v1.4.1/frontend.json",
+    "status": "INHERITED_SUBCATEGORY",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_0e6809fdc2de7b84",
+    "name": "James L Williams Middle East",
+    "sector": "testing",
+    "subcategory": "testing__0",
+    "source": "data/releases/v1.4.1/frontend.json",
+    "status": "INHERITED_SUBCATEGORY",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_ae0db0666a10430c",
+    "name": "Al Shafar United for Electromechanical Engineering LLC",
+    "sector": "bms",
+    "subcategory": "bms__0",
+    "source": "data/releases/v1.4.1/frontend.json",
+    "status": "INHERITED_SUBCATEGORY",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_dee9b87878cf229f",
+    "name": "Al Shirawi Electrical & Mechanical Engineering Company",
+    "sector": "testing",
+    "subcategory": "testing__0",
+    "source": "data/releases/v1.4.1/frontend.json",
+    "status": "INHERITED_SUBCATEGORY",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_e2c890047be62049",
+    "name": "Core Emirates",
+    "sector": "testing",
+    "subcategory": "testing__0",
+    "source": "data/releases/v1.4.1/frontend.json",
+    "status": "INHERITED_SUBCATEGORY",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_be7062d3cf37c005",
+    "name": "Johnson Controls",
+    "sector": "bms",
+    "subcategory": "bms__0",
+    "source": "data/releases/v1.4.1/frontend.json",
+    "status": "INHERITED_SUBCATEGORY",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_98e1b3b8ac2deeae",
+    "name": "Honeywell",
+    "sector": "bms",
+    "subcategory": "bms__0",
+    "source": "data/releases/v1.4.1/frontend.json",
+    "status": "INHERITED_SUBCATEGORY",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_27d174c53635414f",
+    "name": "Serve Point Energy Technical Services",
+    "sector": "testing",
+    "subcategory": "testing__0",
+    "source": "data/releases/v1.4.1/frontend.json",
+    "status": "INHERITED_SUBCATEGORY",
+    "checked": "2026-12-08"
+  }
+]
