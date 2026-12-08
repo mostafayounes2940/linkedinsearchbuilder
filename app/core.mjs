@@ -51,4 +51,33 @@ function runNameTests(d,baseline){
  return n;
 }
 
-export {project,companySet,idsFor,buildUrl,runTests,buildBatches,runExpansionTests,nameSearches,runNameTests};
+
+const PLAN_PREFIX="#search=";
+function encodePlan(d,sector,titleId,custom,selected){
+ const all=companySet(d,sector);
+ if(!d.categories.some(c=>c.id===sector)||!selected.size||[...selected].some(id=>!all.has(id)))throw Error("Invalid selection");
+ if(!["custom","group-est","group-proc"].includes(titleId)&&!d.titles.some(t=>t.id===titleId))throw Error("Invalid title");
+ const text=titleId==="custom"?String(custom).trim():"";
+ if(titleId==="custom"&&(!text.replace(/"/g,"").trim()||text.length>200))throw Error("Invalid custom title");
+ const included=[...all].filter(x=>selected.has(x)),excluded=[...all].filter(x=>!selected.has(x));
+ const useExcluded=excluded.length<included.length;
+ return PLAN_PREFIX+encodeURIComponent(JSON.stringify({v:d.version,s:sector,t:titleId,c:text,m:useExcluded?"exclude":"include",ids:useExcluded?excluded:included}));
+}
+function decodePlan(d,hash){
+ if(typeof hash!=="string"||!hash.startsWith(PLAN_PREFIX)||hash.length>50000)throw Error("Invalid search link");
+ const p=JSON.parse(decodeURIComponent(hash.slice(PLAN_PREFIX.length)));
+ if(!p||p.v!==d.version)throw Error("Search link uses another database release");
+ if(!d.categories.some(x=>x.id===p.s)||(!["custom","group-est","group-proc"].includes(p.t)&&!d.titles.some(t=>t.id===p.t))||typeof p.c!=="string"||p.c.length>200||(p.t==="custom"&&!p.c.replace(/"/g,"").trim())||!["include","exclude"].includes(p.m)||!Array.isArray(p.ids))throw Error("Invalid search link");
+ const all=companySet(d,p.s),ids=new Set(p.ids);
+ if(ids.size!==p.ids.length||[...ids].some(id=>typeof id!=="string"||!all.has(id)))throw Error("Invalid company selection");
+ const selected=new Set([...all].filter(id=>p.m==="include"?ids.has(id):!ids.has(id)));
+ if(!selected.size)throw Error("Empty selection");
+ return {sector:p.s,titleId:p.t,custom:p.c,selected};
+}
+function runPlanTests(d){
+ let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};
+ for(const c of d.categories){const all=companySet(d,c.id);for(const selected of [all,new Set([...all].slice(0,1)),new Set([...all].slice(1))]){if(!selected.size)continue;const h=encodePlan(d,c.id,"custom",'مدير & Tender / MEP #1',selected),p=decodePlan(d,h);ok(p.sector===c.id&&p.titleId==="custom"&&p.custom==='مدير & Tender / MEP #1',"plan title roundtrip");ok(JSON.stringify([...p.selected])===JSON.stringify([...selected]),"plan selection roundtrip");const ids=idsFor(d,p.selected),links=nameSearches(d,p.selected,'"Estimation Manager"');ok(d.companies.filter(x=>p.selected.has(x.id)&&x.searchMode==="NAME_KEYWORD").length===links.flatMap(x=>x.companies).length,"all name searches");ok(JSON.stringify(ids)===JSON.stringify(idsFor(d,selected)),"exact IDs unchanged");}}
+ const cat=d.categories[0].id,all=companySet(d,cat),valid=encodePlan(d,cat,"group-est","",all);let rejected=0;for(const h of ["#search=%",valid.replace(/1\.4\.0/,"0.0.0"),PLAN_PREFIX+encodeURIComponent(JSON.stringify({v:d.version,s:cat,t:"group-est",c:"",m:"include",ids:["fake"]})),PLAN_PREFIX+encodeURIComponent(JSON.stringify({v:d.version,s:cat,t:"group-est",c:"",m:"include",ids:[]}))])try{decodePlan(d,h)}catch{rejected++;}ok(rejected===4,"invalid plans rejected");return n;
+}
+
+export {project,companySet,idsFor,buildUrl,runTests,buildBatches,runExpansionTests,nameSearches,runNameTests,encodePlan,decodePlan,runPlanTests};
