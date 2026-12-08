@@ -32,3 +32,6 @@ Do not sum discovered sector counts as unique companies. Historical numbers are 
 
 ## Next work
 Receive Manus v1.1.0 ZIP; archive v1.0.0 and v1.1.0 intact; validate schemas and compare evidence, counts, memberships, historical leads and regressions. Create audit report; test full-sector links with owner. Build card after database acceptance. Website and public launch later.
+
+## Private preview
+Owner requested a standalone HTML preview while research continues. index.html now generated from v1.0.0, not an approved public release. 888 core assertions executed; browser UI and signed-in search tests pending. See docs/PREVIEW.md.

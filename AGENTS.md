@@ -20,3 +20,6 @@ Owner: Mostafa Younes. Project: LinkedIn Search Builder. This repository is the 
 
 ## Definition of done
 Test schema, IDs, foreign keys, deduplication, sector coverage, cross-sector bindings, lossless URL encoding and full selection. Record before/after counts, evidence and unresolved risks. Signed-in tests must be recorded separately. Do not claim the 1,000-company target is reached unless actually verified.
+
+## Open the builder
+Fetch latest main and use committed index.html on owner requests to open the builder. See docs/PREVIEW.md. Rebuild and test after changes; commit the source, generated preview and documentation together. Never reconstruct stale chat data. Preview does not constitute public release approval.

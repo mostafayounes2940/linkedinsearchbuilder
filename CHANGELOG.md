@@ -9,3 +9,6 @@
 
 ## Manus v1.0.0 — 2026-11-30 (reported)
 217 verified companies / 218 IDs / 223 memberships. 1,473 master records. Target not reached; signed-in capacity not tested. Phase 2 pending.
+
+## 2026-12-08 — private preview
+Standalone HTML, reusable source, versioned data manifest and build/test scripts. 888 core assertions passed. Browser UI and authenticated LinkedIn tests remain pending. No deployment.

@@ -19,3 +19,6 @@ The original company-name Boolean approach failed as it grew. The owner confirme
 Manus v1.0.0 reports 217 verified companies, 218 IDs, 223 sector memberships and 1,473 master records. Target: 1,000+ verified unique companies if evidence supports it. Phase 2 is outstanding. Do not call the dataset complete or publish yet.
 
 This repository is the shared project handoff, not an always-running agent. Future agents require authorized GitHub access. Keep research evidence, decisions and status up to date in commits.
+
+## Private HTML preview
+[Download index.html](index.html) and open locally. See [preview instructions](docs/PREVIEW.md). Always use the latest main version. Research preview only; no deployment.
