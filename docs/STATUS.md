@@ -41,3 +41,6 @@ GitHub Pages enabled by owner. Compact bilingual redesign committed; research v1
 
 ## Logo refinement
 Theme-aware LinkedIn mark: original vector geometry retained, removed white backing, neutral blue-grey on dark and LinkedIn blue on light; compact low-contrast tile. Minor text contrast/readability and mobile touch-target refinements. Clear stale copy confirmation when generated URL changes. Original data, profile image/link and search core preserved. 888 core assertions passed; UI JavaScript parses. Actual browser visual and signed-in LinkedIn tests not run.
+
+## Approved workspace layout
+Owner approved visual reference: centered Comfortaa hero, branded header with real avatar, icon-led compact stats, aligned two-column builder and how-it-works timeline, explicit title-only global action, footer status. Zain RTL and light mode retained; single column under 820px, mobile actions stack. Original dataset, core and existing UI JavaScript unchanged; 888 core assertions passed, static element references and syntax verified. No actual browser screenshot comparison or authenticated LinkedIn tests in this environment. The approved visual is a guide, not a pixel-perfect asset.
