@@ -12,3 +12,6 @@
 
 ## 2026-12-08 — private preview
 Standalone HTML, reusable source, versioned data manifest and build/test scripts. 888 core assertions passed. Browser UI and authenticated LinkedIn tests remain pending. No deployment.
+
+## 2026-12-08 — ESTITONIC-inspired interface
+Comfortaa/Zain, dark cyan/blue visual system, light theme, responsive custom pickers, profile link with temporary initials. Preserve exact dataset and URL core. Browser visual testing pending.

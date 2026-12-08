@@ -10,3 +10,6 @@ Source: app/preview-source.json points to the immutable Manus v1.0.0 release; ap
 888 assertions passed in the JS execution environment against the actual GitHub dataset, using the same core functions embedded in the generated HTML. Covers 11 sectors, keys, membership hierarchy, full URL roundtrip, deduplication, individual and group selection, global explicit search, special-character encoding and invalid inputs. Browser UI and signed-in LinkedIn tests were not executed. Full-sector links include all selected IDs, with capacity warning; no silent truncation. FM has no verified eligible companies in v1.0.0.
 
 No public hosting or personal website integration.
+
+## Visual update — ESTITONIC-inspired
+Use Comfortaa and Zain via Google Fonts with local system fallback (no copied private font assets). Dark palette and gradient reference the ESTITONIC website design, with optional persistent light mode. Custom searchable job picker, sector picker, rounded cards, mobile inline menus, keyboard navigation, and a header link to the owner's public LinkedIn profile. Avatar initials are a temporary fallback pending an owner-provided photograph; no copied or unverified image. Business logic and embedded research data unchanged. GitHub Pages is now owner-enabled; public preview is not a final data release. UI reference/embedded data checks only; browser testing pending.
