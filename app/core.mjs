@@ -112,4 +112,32 @@ function runPrimaryTests(d){
  }ok(primarySearch(d,companySet(d,d.categories[0].id),"")===null,"empty title");return n;
 }
 
-export {project,companySet,idsFor,buildUrl,runTests,buildBatches,runExpansionTests,nameSearches,runNameTests,encodePlan,decodePlan,runPlanTests,runConsultantTests,primarySearch,runPrimaryTests};
+
+function automaticPlan(d,selected,q){
+ if(typeof q!=="string"||!q.trim()||!selected.size)return [];
+ const exact=d.companies.filter(c=>selected.has(c.id)&&c.ids.length),out=[];
+ let group=[],ids=new Set();
+ const flush=()=>{if(group.length)out.push({kind:"exact",companies:group.map(c=>c.id),names:group.map(c=>c.name),url:buildUrl(q,[...ids])});group=[];ids=new Set();};
+ for(const c of exact){const next=new Set([...ids,...c.ids]);if(group.length&&(next.size>25||buildUrl(q,[...next]).length>1800))flush();group.push(c);for(const id of c.ids)ids.add(id);}flush();
+ for(const n of nameSearches(d,selected,q,3))out.push({kind:"name",...n});
+ return out;
+}
+function runAutomaticTests(d){
+ let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};
+ for(const cat of d.categories){
+ const all=companySet(d,cat.id),exact=new Set(d.companies.filter(c=>all.has(c.id)&&c.ids.length).map(c=>c.id)),names=new Set([...all].filter(id=>!exact.has(id)));
+ for(const sel of [all,exact,names,new Set([...all].slice(0,1)),new Set([...all].slice(1)),new Set()]){
+ const q='"Estimation Manager" OR "Tender Manager"',plan=automaticPlan(d,sel,q),flat=plan.flatMap(x=>x.companies);
+ ok(flat.length===sel.size&&new Set(flat).size===sel.size&&flat.every(id=>sel.has(id)),"lossless unique company coverage");
+ ok(plan.every(p=>p.url.startsWith("https://www.linkedin.com/search/results/people/")),"native URLs");
+ ok(plan.every(p=>p.kind==="name"?p.companies.length<=3&&!p.url.includes("currentCompany="):JSON.parse(decodeURIComponent(p.url.split("currentCompany=")[1])).length<=25),"bounded groups");
+ const allIds=plan.filter(p=>p.kind==="exact").flatMap(p=>JSON.parse(decodeURIComponent(p.url.split("currentCompany=")[1])));
+ ok(JSON.stringify([...new Set(allIds)].sort())===JSON.stringify(idsFor(d,sel).sort()),"all numeric IDs");
+ ok(!plan.length||!idsFor(d,sel).length||plan[0].kind==="exact","exact first");
+ }
+ }
+ ok(automaticPlan(d,companySet(d,d.categories[0].id),"").length===0,"blank title");
+ return n;
+}
+
+export {project,companySet,idsFor,buildUrl,runTests,buildBatches,runExpansionTests,nameSearches,runNameTests,encodePlan,decodePlan,runPlanTests,runConsultantTests,primarySearch,runPrimaryTests,automaticPlan,runAutomaticTests};
