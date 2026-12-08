@@ -91,3 +91,12 @@ Date 2026-12-08. Based on v1.1.1 (all 466 Manus production companies plus 19 cro
 |Oil & Gas / EPC Contractors|4|83|83|83|
 
 Unique companies 485, unique numeric IDs 486, sector memberships 521. 684 job titles and 273 subcategories unchanged. 515 unique companies short of 1,000 target. Source archive structural audit in v1.1.1. Review of specific gaps is not independent re-verification of every original ID. Some companies are international manufacturers/partners with UAE market relevance, not necessarily a separate local employing entity. User applies location on LinkedIn. 894 core assertions, generated HTML data equality passed. Signed-in actual LinkedIn filter behavior and desktop/mobile rendering remain untested. Approved UI preserved.
+
+## v1.3.0 expansion branch
+485 unique companies, 486 inherited IDs, 539 sector memberships (18 new, including five MEP). 894 existing + 1048 expansion assertions passed in JS isolate. No new ID verified; 8 MEP candidates pending. Original v1.1.0 ZIP/backlog unavailable in this session. See [audit](../data/releases/v1.3.0/AUDIT.md). Browser and signed-in LinkedIn tests outstanding; main unchanged.
+
+## v1.4.0 — owner-authorized mixed coverage PR
+844 total records (485 exact-ID, 359 directory-listed name-only), 939 memberships, 684 titles, 273 subcategories. All 11 sectors expanded in this pass. MEP 100 (17 exact-ID, 83 name-only). No new IDs verified; full Manus backlog unavailable. Name search is approximate and separately labeled. 2,534 assertions executed in JS isolate, UI syntax and generated data equality passed; no signed-in or interactive visual tests. Main unchanged. See [audit](../data/releases/v1.4.0/AUDIT.md).
+
+## UI v1.5.0 — unified search plan and workspace polish (data v1.4.0)
+Primary actions cover every selected company: exact-only opens/copies native LinkedIn URL, mixed or name-only shows one complete search plan and copies a portable version-bound URL. Name/ID links stay separate; manual navigation, no automatic tab burst. Compact selection encoding uses included or excluded stable IDs, validates title/sector/database version and fails closed. Consistent surface radii and spacing, centered CSS chevrons, profile text-only hover, shared card hover and footer alignment. Data unchanged (844 records, 485 exact-ID, 359 name-only). 894 + 1048 + 574 + 133 JavaScript assertions executed, static element references, UI syntax and embedded dataset verified. Actual visual and authenticated LinkedIn tests outstanding.

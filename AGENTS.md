@@ -10,10 +10,10 @@ Owner: Mostafa Younes. Project: LinkedIn Search Builder. This repository is the 
 
 ## Non-negotiable
 - Owner's personal website, not ESTITONIC; no website changes, public launch, deployment or visibility changes without owner instruction.
-- UAE first. Two main selectors: Job Title and Target Sector; all verified companies selected by default. Optional individual/subcategory deselection. Copy Search Link and Search LinkedIn. No country selector; apply location on LinkedIn.
-- Numeric LinkedIn Current Company filters, not long company-name Boolean expressions. No login credentials, outreach automation, rate-limit circumvention or undisclosed scraping.
+- UAE first. Two main selectors: Job Title and Target Sector; all eligible exact-ID and separately labeled directory-listed name-only companies selected by default. Optional individual/subcategory deselection. Copy Search Link and Search LinkedIn. No country selector; apply location on LinkedIn.
+- Numeric LinkedIn Current Company filters remain the primary exact search. Owner instruction 2026-12-08 supersedes ID-only eligibility: documented UAE directory-listed names without confirmed numeric IDs may be selected as clearly marked NAME_KEYWORD records. Generate separate keyword links, maximum three names per link, never infer IDs or mix names into the exact filter. No login credentials, outreach automation, rate-limit circumvention or undisclosed scraping.
 - Preserve one search per entire sector wherever supported; never silently truncate. A fallback may use lossless batches only with explicit user-facing notice when necessary.
-- Company identity, ID evidence, market relevance, and sector membership are distinct verification gates. Never guess IDs or treat historical leads as confirmed. Preserve stable internal IDs and record merge/alias mappings. Only evidenced memberships and verified entity IDs are eligible for selection.
+- Company identity, ID evidence, market relevance, and sector membership are distinct verification gates. Never guess IDs or treat historical leads as confirmed. Preserve stable internal IDs and record merge/alias mappings. Only evidenced memberships are eligible; unconfirmed IDs must remain absent, with directory-listed names searchable solely in the separate keyword mode.
 - Never claim live LinkedIn tests from static encoding checks. Owner has confirmed 27 company/group labels work; larger capacity is unknown.
 - Preserve original research releases; validate newer versions before promoting. Do not overwrite originals or commit credentials, personal profile exports, tokens or proprietary secrets.
 - Use a branch/PR for substantive changes after initial bootstrap; no force pushes. Do not merge unrelated changes.

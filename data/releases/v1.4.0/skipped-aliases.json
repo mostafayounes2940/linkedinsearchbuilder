@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Danway LLC",
+    "cat": "mep",
+    "reason": "Existing exact ID; not creating name duplicate",
+    "existing": "Danway LLC"
+  },
+  {
+    "name": "Danway LLC",
+    "cat": "oil_gas",
+    "reason": "Existing exact ID; not creating name duplicate",
+    "existing": "Danway LLC"
+  }
+]

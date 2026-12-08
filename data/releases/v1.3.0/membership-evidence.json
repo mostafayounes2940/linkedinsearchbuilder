@@ -1,0 +1,282 @@
+[
+  {
+    "company": "co_207c33ec31065e4e",
+    "name": "CSCEC Middle East",
+    "ids": [
+      "1625783"
+    ],
+    "category": "mep",
+    "subs": [
+      "mep__integrated_electromechanical_contractors",
+      "mep__high_rise_mep_contractors"
+    ],
+    "source": "https://www.cscec.ae/about-china-state-construction-middle-east-2/china-state-construction-middle-east-capabilities/",
+    "note": "UAE MEP division since 2003; high-rise MEP hiring https://ae.linkedin.com/jobs/view/mep-project-manager-at-cscec-middle-east-4461140784.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_034b9dd693b15aa5",
+    "name": "Al Naboodah Construction Group LLC (ANCG)",
+    "ids": [
+      "111713933"
+    ],
+    "category": "mep",
+    "subs": [
+      "mep__integrated_electromechanical_contractors"
+    ],
+    "source": "https://alnaboodahconstruction.com/about-us",
+    "note": "Group MEP business; separate Trans Gulf page unchanged.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_f99b63d60002c623",
+    "name": "Trojan Construction Holding",
+    "ids": [
+      "3682442"
+    ],
+    "category": "mep",
+    "subs": [
+      "mep__integrated_electromechanical_contractors"
+    ],
+    "source": "https://trojanholding.com/subsidiary/royal-advance-electromechanical-works",
+    "note": "Group MEP packages via named subsidiary; group ID only.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_f99b63d60002c623",
+    "name": "Trojan Construction Holding",
+    "ids": [
+      "3682442"
+    ],
+    "category": "fm",
+    "subs": [
+      "fm__integrated_facilities_management",
+      "fm__hard_fm",
+      "fm__soft_fm"
+    ],
+    "source": "https://trojanholding.com/index.php/subsidiary/trojan-international-facilities-management",
+    "note": "Group FM via named UAE subsidiary; group ID only.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_cab1ec15fb0d98ca",
+    "name": "Target Engineering Construction Company",
+    "ids": [
+      "435462"
+    ],
+    "category": "main_contractors",
+    "subs": [
+      "main_contractors__building_construction_contractors",
+      "main_contractors__industrial_construction_contractors",
+      "main_contractors__marine_construction_contractors"
+    ],
+    "source": "https://www.target.ae/our-divisions",
+    "note": "UAE civil building and marine divisions.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_cab1ec15fb0d98ca",
+    "name": "Target Engineering Construction Company",
+    "ids": [
+      "435462"
+    ],
+    "category": "mep",
+    "subs": [
+      "mep__industrial_mep_contractors",
+      "mep__electrical_contractors"
+    ],
+    "source": "https://www.target.ae/our-divisions/electrical-division",
+    "note": "Industrial electrical, instrumentation and controls; https://www.target.ae/our-divisions/mechanical-oil-and-gas-division.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_0b22911a13d0aedb",
+    "name": "Black & White Engineering",
+    "ids": [
+      "5294086"
+    ],
+    "category": "consultants",
+    "subs": [
+      "consultants__mep_design_consultants"
+    ],
+    "source": "https://bw-engineering.com/insights/engineering-consultancy-dubai/",
+    "note": "Dubai office; MEP design scope https://www.protenders.com/en/companies/black-white-engineering/profile.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_1fec6c4cbc8a3b37",
+    "name": "RED Engineering Design",
+    "ids": [
+      "1044314"
+    ],
+    "category": "consultants",
+    "subs": [
+      "consultants__mep_design_consultants",
+      "consultants__multidisciplinary_engineering"
+    ],
+    "source": "https://www.red-eng.com/our-services/design-engineering",
+    "note": "MEP consultancy; Dubai office https://www.red-eng.com/contact-us.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_f83d86e56c7b8814",
+    "name": "TRANS GULF ELECTRO-MECHANICAL LLC",
+    "ids": [
+      "1935938"
+    ],
+    "category": "district_energy",
+    "subs": [
+      "district_energy__district_cooling_epc_contractors",
+      "district_energy__cooling_plant_contractors"
+    ],
+    "source": "https://www.transgulfem.com/what-we-do/district-cooling-plant-at-business-bay-empower",
+    "note": "Dubai district cooling plant.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_f83d86e56c7b8814",
+    "name": "TRANS GULF ELECTRO-MECHANICAL LLC",
+    "ids": [
+      "1935938"
+    ],
+    "category": "fire",
+    "subs": [
+      "fire__fire_protection_contractors"
+    ],
+    "source": "https://www.alnaboodahconstruction.com/our-business/trans-gulf",
+    "note": "TransPro firefighting division.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_77c7c4641eab778d",
+    "name": "Sasko Prime Electromechanical Services LLC",
+    "ids": [
+      "107571822"
+    ],
+    "category": "mep",
+    "subs": [
+      "mep__fire_protection_contractors"
+    ],
+    "source": "https://www.saskoprime.com/about-us",
+    "note": "Dubai passive fire specialist only.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_0e6809fdc2de7b84",
+    "name": "James L Williams Middle East",
+    "ids": [
+      "343420"
+    ],
+    "category": "district_energy",
+    "subs": [
+      "district_energy__cooling_plant_contractors"
+    ],
+    "source": "https://jlwme.com/utilities-infrastructure/",
+    "note": "District cooling plant and chilled water systems.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_923f0bd6ef8a7149",
+    "name": "BK Gulf",
+    "ids": [
+      "423108"
+    ],
+    "category": "fm",
+    "subs": [
+      "fm__integrated_facilities_management"
+    ],
+    "source": "https://www.bkgulf.com/",
+    "note": "UAE facilities management services.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_923f0bd6ef8a7149",
+    "name": "BK Gulf",
+    "ids": [
+      "423108"
+    ],
+    "category": "fire",
+    "subs": [
+      "fire__fire_protection_contractors"
+    ],
+    "source": "https://www.bkgulf.com/our-services/infrastructure-fire-systems",
+    "note": "UAE fire systems and DCD certification.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_923f0bd6ef8a7149",
+    "name": "BK Gulf",
+    "ids": [
+      "423108"
+    ],
+    "category": "district_energy",
+    "subs": [
+      "district_energy__cooling_plant_contractors"
+    ],
+    "source": "https://www.bkgulf.com/our-services/infrastructure-fire-systems",
+    "note": "District cooling plant portfolio.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_59f4e92f805f8ba4",
+    "name": "ALEMCO",
+    "ids": [
+      "3584375"
+    ],
+    "category": "fm",
+    "subs": [
+      "fm__technical_maintenance",
+      "fm__mep_maintenance"
+    ],
+    "source": "https://www.alemco.ae/about",
+    "note": "Full maintenance and FM.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_41d62c2d6e3c3ae0",
+    "name": "MENASCO",
+    "ids": [
+      "13242834"
+    ],
+    "category": "fire",
+    "subs": [
+      "fire__fire_protection_contractors",
+      "fire__fire_alarm_systems"
+    ],
+    "source": "https://menascouae.com/services/",
+    "note": "Firefighting and fire detection/alarm services.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_dee9b87878cf229f",
+    "name": "Al Shirawi Electrical & Mechanical Engineering Company",
+    "ids": [
+      "13720321"
+    ],
+    "category": "fire",
+    "subs": [
+      "fire__fire_protection_contractors"
+    ],
+    "source": "https://engineering.alshirawi.com/our-services/",
+    "note": "Fire protection in MEP services; FM affiliate distinct.",
+    "id_provenance": "Inherited verified v1.2.0 ID; not independently reverified.",
+    "checked": "2026-12-08"
+  }
+]

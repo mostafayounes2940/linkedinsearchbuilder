@@ -32,3 +32,12 @@ Import all 466 source companies and 467 IDs; independently expand sector members
 
 ## 2026-12-08 — v1.2.0
 Recover 19 distinct companies from nonproduction entity evidence and confirm UAE/activity scope from public sources. Add 21 memberships. Current totals 485 / 486 IDs / 521 memberships; 894 assertions passed. No live ID re-fetch or signed-in tests.
+
+## 2026-12-08 — v1.3.0 expansion branch
+18 evidenced sector additions, optional manual lossless batch links, unchanged company IDs and taxonomy; no new numeric IDs. See release audit. Main unchanged pending review.
+
+## 2026-12-08 — v1.4.0 mixed coverage branch
+359 new directory-listed names, 400 new memberships; total 844 company records and 939 memberships, including 100 MEP entries (17 exact-ID and 83 name-only). 485 exact-ID companies retained. Separate name keyword links and copy-all action, all selected by default; exact search unchanged. 2,534 JS assertions passed; UI syntax and embedded data checks passed; browser/signed-in tests outstanding. No new numeric IDs verified. Source sampling, not exhaustive.
+
+## UI v1.5.0 — unified search plan and workspace polish (data v1.4.0)
+Primary actions cover every selected company: exact-only opens/copies native LinkedIn URL, mixed or name-only shows one complete search plan and copies a portable version-bound URL. Name/ID links stay separate; manual navigation, no automatic tab burst. Compact selection encoding uses included or excluded stable IDs, validates title/sector/database version and fails closed. Consistent surface radii and spacing, centered CSS chevrons, profile text-only hover, shared card hover and footer alignment. Data unchanged (844 records, 485 exact-ID, 359 name-only). 894 + 1048 + 574 + 133 JavaScript assertions executed, static element references, UI syntax and embedded dataset verified. Actual visual and authenticated LinkedIn tests outstanding.

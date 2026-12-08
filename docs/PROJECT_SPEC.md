@@ -44,3 +44,6 @@ Static frontend-ready JSON; no backend necessary for initial scope. One master c
 4. Build and test standalone card against approved dataset.
 5. Integrate with personal site design only after owner approval.
 6. Public launch with accurate coverage statement and instructions.
+
+## 2026-12-08 owner-approved mixed coverage (supersedes ID-only eligibility)
+Retain exact currentCompany search for all previously confirmed numeric IDs. Add UAE directory-listed name-only companies with source and category, no invented ID, clear status. All selected by default; exact link and additional separate keyword links cover the union. Name keyword searches use (title) AND (quoted name or short OR group), default one name per link, optionally two or three. No claim of native current employer matching or complete results; verify employer and UAE location in LinkedIn. Copy all links includes both modes. Existing main design and manual exact-ID fallback retained. Distinguish listed names from verified IDs in statistics, evidence and reporting.

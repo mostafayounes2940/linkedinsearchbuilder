@@ -13,4 +13,71 @@ function buildUrl(q,ids,global=false){if(typeof q!=="string"||!q.trim())throw Er
 function runTests(d){let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};const parse=u=>Object.fromEntries(u.split("?")[1].split("&").map(x=>{let i=x.indexOf("=");return [x.slice(0,i),decodeURIComponent(x.slice(i+1))];}));const q='"Estimation Manager"';const companies=new Set(d.companies.map(c=>c.id)), cats=new Set(d.categories.map(c=>c.id)), subs=new Map(d.subs.map(s=>[s.id,s]));ok(cats.size===11,"11 sectors");ok(companies.size===d.companies.length,"unique companies");ok(new Set(d.titles.map(t=>t.id)).size===d.titles.length,"unique titles");ok(d.memberships.every(m=>companies.has(m.company)&&cats.has(m.category)&&m.subs.every(s=>subs.get(s)?.category===m.category)),"membership integrity");ok(d.subs.every(s=>!s.parent||subs.get(s.parent)?.category===s.category),"hierarchy");
  for(const c of d.categories){const all=companySet(d,c.id),ids=idsFor(d,all);ok(ids.length===new Set(ids).size,"unique IDs");if(ids.length){const p=parse(buildUrl(q,ids));ok(p.keywords===q,"title");ok(JSON.stringify(JSON.parse(p.currentCompany))===JSON.stringify(ids),"all selected IDs retained");ok(!("geoUrn" in p),"no location");const one=[...all][0];all.delete(one);ok(!all.has(one),"deselect");if(all.size)ok(JSON.stringify(JSON.parse(parse(buildUrl(q,idsFor(d,all))).currentCompany))===JSON.stringify(idsFor(d,all)),"subset");}for(const s of d.subs.filter(s=>s.category===c.id)){const set=companySet(d,c.id),g=companySet(d,c.id,s.id);ok([...g].every(x=>set.has(x)),"subcategory subset");for(const x of g)set.delete(x);ok([...g].every(x=>!set.has(x)),"group deselect");for(const x of g)set.add(x);ok(set.size===companySet(d,c.id).size,"group restore");}}
  ok(!("currentCompany" in parse(buildUrl(q,[],true))),"global explicit");ok(JSON.parse(parse(buildUrl(q,["123","123","456"])).currentCompany).length===2,"dedup");ok(parse(buildUrl('"مدير & Engineer" OR "Bid Manager"',['123'])).keywords==='"مدير & Engineer" OR "Bid Manager"',"encoding");let rejected=0;for(const [q,ids] of [["",["1"]],["x",[]],["x",["bad"]]])try{buildUrl(q,ids)}catch{rejected++;}ok(rejected===3,"invalid input");return n;}
-export {project,companySet,idsFor,buildUrl,runTests};
+
+function buildBatches(q,ids,size=25){
+ if(!Number.isSafeInteger(size)||size<1)throw Error("Invalid batch size");
+ buildUrl(q,ids);
+ const unique=[...new Set(ids)],out=[];
+ for(let i=0;i<unique.length;i+=size)out.push({ids:unique.slice(i,i+size),url:buildUrl(q,unique.slice(i,i+size))});
+ return out;
+}
+function runExpansionTests(d,baseline){
+ let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};const q='"Estimation Manager"';
+ ok(JSON.stringify(d.titles)===JSON.stringify(baseline.titles),"titles unchanged");
+ ok(JSON.stringify(d.categories)===JSON.stringify(baseline.categories),"sectors unchanged");
+ ok(JSON.stringify(d.subs)===JSON.stringify(baseline.subs),"taxonomy unchanged");
+ for(const c of baseline.companies)ok(JSON.stringify(d.companies.find(x=>x.id===c.id))===JSON.stringify(c),"company preserved");
+ for(const m of baseline.memberships){const a=d.memberships.find(x=>x.company===m.company&&x.category===m.category);ok(a&&m.subs.every(s=>a.subs.includes(s)),"membership preserved");}
+ ok(new Set(d.memberships.map(m=>m.company+"|"+m.category)).size===d.memberships.length,"unique memberships");
+ for(const size of [10,25,50,75,100,150,200,250]){const ids=Array.from({length:251},(_,i)=>String(i+1));const b=buildBatches(q,[...ids,ids[0]],size);ok(JSON.stringify(b.flatMap(x=>x.ids))===JSON.stringify(ids),"lossless batches");ok(b.every(x=>x.ids.length<=size&&x.url===buildUrl(q,x.ids)),"batch URLs");}
+ for(const c of d.categories){const ids=idsFor(d,companySet(d,c.id));if(!ids.length)continue;const batches=buildBatches(q,ids,25);ok(JSON.stringify(batches.flatMap(x=>x.ids))===JSON.stringify(ids),"sector batches");ok(batches.every(b=>JSON.stringify(JSON.parse(decodeURIComponent(b.url.split("&currentCompany=")[1])))===JSON.stringify(b.ids)),"roundtrip");}
+ return n;
+}
+
+
+function nameSearches(d,selected,q,size=1){
+ if(!Number.isSafeInteger(size)||size<1||size>3)throw Error("Invalid name batch size");
+ if(typeof q!=="string"||!q.trim())return [];
+ const names=d.companies.filter(c=>selected.has(c.id)&&c.searchMode==="NAME_KEYWORD"&&c.ids.length===0);
+ const out=[];
+ for(let i=0;i<names.length;i+=size){const group=names.slice(i,i+size);const terms=group.map(c=>'"'+c.name.replace(/"/g,"").trim()+'"');const query="("+q+") AND ("+terms.join(" OR ")+")";out.push({companies:group.map(c=>c.id),names:group.map(c=>c.name),url:buildUrl(query,[],true)});}
+ return out;
+}
+function runNameTests(d,baseline){
+ let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};const q='"Estimation Manager" OR "Tender Manager"';
+ for(const c of baseline.companies)ok(JSON.stringify(d.companies.find(x=>x.id===c.id))===JSON.stringify(c),"old company unchanged");
+ ok(d.companies.filter(c=>c.searchMode==="NAME_KEYWORD").every(c=>c.ids.length===0&&c.directoryListed===true),"no guessed IDs");
+ for(const cat of d.categories){const all=companySet(d,cat.id),exact=idsFor(d,all),previous=idsFor(baseline,companySet(baseline,cat.id));ok(JSON.stringify(exact)===JSON.stringify(previous),"exact URL unchanged");const expected=d.companies.filter(c=>all.has(c.id)&&c.searchMode==="NAME_KEYWORD").map(c=>c.id);for(const size of [1,2,3]){const links=nameSearches(d,all,q,size);ok(JSON.stringify(links.flatMap(x=>x.companies))===JSON.stringify(expected),"name coverage");ok(links.every(x=>x.companies.length<=size&&!x.url.includes("currentCompany")&&decodeURIComponent(x.url).includes(q)),"name URL isolation");}ok(nameSearches(d,new Set(),q).length===0,"empty selection");}
+ return n;
+}
+
+
+const PLAN_PREFIX="#search=";
+function encodePlan(d,sector,titleId,custom,selected){
+ const all=companySet(d,sector);
+ if(!d.categories.some(c=>c.id===sector)||!selected.size||[...selected].some(id=>!all.has(id)))throw Error("Invalid selection");
+ if(!["custom","group-est","group-proc"].includes(titleId)&&!d.titles.some(t=>t.id===titleId))throw Error("Invalid title");
+ const text=titleId==="custom"?String(custom).trim():"";
+ if(titleId==="custom"&&(!text.replace(/"/g,"").trim()||text.length>200))throw Error("Invalid custom title");
+ const included=[...all].filter(x=>selected.has(x)),excluded=[...all].filter(x=>!selected.has(x));
+ const useExcluded=excluded.length<included.length;
+ return PLAN_PREFIX+encodeURIComponent(JSON.stringify({v:d.version,s:sector,t:titleId,c:text,m:useExcluded?"exclude":"include",ids:useExcluded?excluded:included}));
+}
+function decodePlan(d,hash){
+ if(typeof hash!=="string"||!hash.startsWith(PLAN_PREFIX)||hash.length>50000)throw Error("Invalid search link");
+ const p=JSON.parse(decodeURIComponent(hash.slice(PLAN_PREFIX.length)));
+ if(!p||p.v!==d.version)throw Error("Search link uses another database release");
+ if(!d.categories.some(x=>x.id===p.s)||(!["custom","group-est","group-proc"].includes(p.t)&&!d.titles.some(t=>t.id===p.t))||typeof p.c!=="string"||p.c.length>200||(p.t==="custom"&&!p.c.replace(/"/g,"").trim())||!["include","exclude"].includes(p.m)||!Array.isArray(p.ids))throw Error("Invalid search link");
+ const all=companySet(d,p.s),ids=new Set(p.ids);
+ if(ids.size!==p.ids.length||[...ids].some(id=>typeof id!=="string"||!all.has(id)))throw Error("Invalid company selection");
+ const selected=new Set([...all].filter(id=>p.m==="include"?ids.has(id):!ids.has(id)));
+ if(!selected.size)throw Error("Empty selection");
+ return {sector:p.s,titleId:p.t,custom:p.c,selected};
+}
+function runPlanTests(d){
+ let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};
+ for(const c of d.categories){const all=companySet(d,c.id);for(const selected of [all,new Set([...all].slice(0,1)),new Set([...all].slice(1))]){if(!selected.size)continue;const h=encodePlan(d,c.id,"custom",'مدير & Tender / MEP #1',selected),p=decodePlan(d,h);ok(p.sector===c.id&&p.titleId==="custom"&&p.custom==='مدير & Tender / MEP #1',"plan title roundtrip");ok(JSON.stringify([...p.selected])===JSON.stringify([...selected]),"plan selection roundtrip");const ids=idsFor(d,p.selected),links=nameSearches(d,p.selected,'"Estimation Manager"');ok(d.companies.filter(x=>p.selected.has(x.id)&&x.searchMode==="NAME_KEYWORD").length===links.flatMap(x=>x.companies).length,"all name searches");ok(JSON.stringify(ids)===JSON.stringify(idsFor(d,selected)),"exact IDs unchanged");}}
+ const cat=d.categories[0].id,all=companySet(d,cat),valid=encodePlan(d,cat,"group-est","",all);let rejected=0;for(const h of ["#search=%",valid.replace(/1\.4\.0/,"0.0.0"),PLAN_PREFIX+encodeURIComponent(JSON.stringify({v:d.version,s:cat,t:"group-est",c:"",m:"include",ids:["fake"]})),PLAN_PREFIX+encodeURIComponent(JSON.stringify({v:d.version,s:cat,t:"group-est",c:"",m:"include",ids:[]}))])try{decodePlan(d,h)}catch{rejected++;}ok(rejected===4,"invalid plans rejected");return n;
+}
+
+export {project,companySet,idsFor,buildUrl,runTests,buildBatches,runExpansionTests,nameSearches,runNameTests,encodePlan,decodePlan,runPlanTests};
