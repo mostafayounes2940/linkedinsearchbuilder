@@ -12,37 +12,31 @@ function init(d){
  const titles=[{id:"group-est",name:"Estimation & Tendering Managers (group)",query:'"Estimation Manager" OR "Tender Manager" OR "Tendering Manager"'},{id:"group-proc",name:"Procurement Managers (group)",query:'"Procurement Manager" OR "Purchasing Manager"'},...d.titles];
  titles.forEach(t=>title.add(new Option(t.name,t.id)));title.add(new Option("Custom Job Title…","custom"));title.value=titles.find(t=>t.name.toLowerCase()==="estimation manager")?.id||titles[0].id;
  d.categories.forEach(c=>sector.add(new Option(c.name+" ("+companySet(d,c.id).size+")",c.id)));sector.value=d.categories[0].id;
- $("version").textContent=tr("Research preview","نسخة تجريبية")+" · v"+d.version+" · "+d.updated;$("stat-companies").textContent=d.companies.length;$("stat-sectors").textContent=d.categories.length;$("stat-titles").textContent=d.titles.length;
+ $("stat-companies").textContent=d.companies.length;$("stat-sectors").textContent=d.categories.length;
  const query=()=>title.value==="custom"?(custom.value.replace(/"/g,"").trim()?'"'+custom.value.replace(/"/g,"").trim()+'"':""):titles.find(t=>t.id===title.value)?.query||"";
- function renderBatches(q,ids){const area=$("batch-area"),list=$("batch-links");list.replaceChildren();area.hidden=!q||!ids.length;if(area.hidden)return;const size=Number($("batch-size").value);const batches=buildBatches(q,ids,size);if(batches.length===1){list.append(el("p",tr("All IDs fit in one search at this chosen size.","كل المعرفات في رابط واحد بالحجم المختار.")));return;}for(let i=0;i<batches.length;i++){const b=batches[i],p=el("p"),a=el("a",tr("Search "+(i+1)+" / "+batches.length+" ("+b.ids.length+" IDs)","بحث "+(i+1)+" / "+batches.length+" ("+b.ids.length+" معرّف)"));a.href=b.url;a.target="_blank";a.rel="noopener noreferrer";p.append(a);list.append(p);}}
- $("batch-size").onchange=()=>renderBatches(query(),idsFor(d,selected));
- function hasNames(){return d.companies.some(c=>selected.has(c.id)&&c.searchMode==="NAME_KEYWORD");}
  const shareBase=()=>location.protocol==="https:"||location.protocol==="http:"?location.href.split(/[?#]/)[0]:"https://mostafayounes2940.github.io/linkedinsearchbuilder/";
- function renderNameLinks(){
- const panel=$("name-search-panel"),list=$("name-links"),exact=$("plan-exact"),q=query(),ids=idsFor(d,selected),names=d.companies.filter(c=>selected.has(c.id)&&c.searchMode==="NAME_KEYWORD");
- panel.hidden=!names.length;list.replaceChildren();exact.replaceChildren();exact.hidden=!ids.length||!q;
- if(!exact.hidden){const count=d.companies.filter(c=>selected.has(c.id)&&c.ids.length).length;const label=el("span",tr(count+" companies · exact ID search",count+" شركة · البحث بالمعرفات"));const a=el("a",tr("Open LinkedIn","افتح لينكدإن"));a.href=buildUrl(q,ids);a.target="_blank";a.rel="noopener noreferrer";exact.append(label,a);}
- const links=nameSearches(d,selected,q,Number($("name-size").value));
- $("name-summary").textContent=tr("Search details · "+names.length+" additional name searches","تفاصيل البحث · "+names.length+" شركة بالاسم");
- $("copy-all-searches").disabled=!q;
- for(const x of links){const p=el("p"),a=el("a",x.names.join(" / "));a.href=x.url;a.target="_blank";a.rel="noopener noreferrer";p.append(a);list.append(p);}
- if(names.length&&!q)list.append(el("p",tr("Choose a job title first.","اختر مسمى وظيفيًا أولًا.")));
- }
- $("name-size").onchange=renderNameLinks;
- $("copy-all-searches").onclick=async()=>{const q=query(),ids=idsFor(d,selected);if(!q)return;const links=nameSearches(d,selected,q,Number($("name-size").value));const text=[...(ids.length?[buildUrl(q,ids)]:[]),...links.map(x=>x.url)].join("\n");if(!text)return;try{await navigator.clipboard.writeText(text);$("feedback").textContent=tr("All individual links copied.","تم نسخ كل الروابط المنفردة.");}catch{$("feedback").textContent=tr("Clipboard unavailable; open or copy links individually.","النسخ غير متاح؛ افتح الروابط أو انسخها منفردة.");}};
+ let activePlan=[];
+ function renderPlan(plan){
+ const panel=$("search-batches"),list=$("batch-list");list.replaceChildren();panel.hidden=plan.length<=1;
+ $("batch-summary").textContent=tr("All search batches · "+plan.length,"كل دفعات البحث · "+plan.length);
+ for(let i=0;i<plan.length;i++){
+ const p=plan[i],row=el("div"),meta=el("div"),heading=el("strong",tr("Batch "+(i+1)+" of "+plan.length+" · "+p.companies.length+" companies","دفعة "+(i+1)+" من "+plan.length+" · "+p.companies.length+" شركة")),sub=el("span",p.kind==="exact"?tr("Current Company filter","فلتر جهة العمل الحالية"):p.names.join(" · ")),a=el("a",tr("Open ↗","فتح ↗"));
+ row.className="batch-row";meta.className="batch-meta";sub.title=p.names.join(", ");meta.append(heading,sub);a.href=p.url;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label",tr("Open LinkedIn batch "+(i+1),"افتح دفعة لينكدإن "+(i+1)));row.append(meta,a);list.append(row);
+ }}
+ async function copyText(value){if(!value)return;try{await navigator.clipboard.writeText(value);$("feedback").textContent=tr("Copied.","تم النسخ.");}catch{out.hidden=false;out.value=value;out.focus();out.select();let copied=false;try{copied=document.execCommand("copy");}catch{}$("feedback").textContent=copied?tr("Copied.","تم النسخ."):tr("Press Ctrl+C to copy.","اضغط Ctrl+C للنسخ.");}}
+ $("copy-all-searches").onclick=()=>copyText(activePlan.map(x=>x.url).join("\n"));
  function sync(){
- $("version").textContent=tr("Research preview","نسخة تجريبية")+" · UI 1.6.1 / data "+d.version+" · "+d.updated;
  $("sector-name").textContent=categoryName(d.categories.find(c=>c.id===sector.value));custom.hidden=title.value!=="custom";
- const ids=idsFor(d,selected),total=companySet(d,sector.value).size,names=d.companies.filter(c=>selected.has(c.id)&&c.searchMode==="NAME_KEYWORD").length;
+ const total=companySet(d,sector.value).size,names=d.companies.filter(c=>selected.has(c.id)&&c.searchMode==="NAME_KEYWORD").length;
  $("count").textContent=tr(selected.size+" of "+total+" selected · "+(selected.size-names)+" exact / "+names+" by name","تم تحديد "+selected.size+" من "+total+" · "+(selected.size-names)+" بالمعرف / "+names+" بالاسم");
- let url="";try{if(query()&&selected.size)url=names?shareBase()+encodePlan(d,sector.value,title.value,custom.value,selected):buildUrl(query(),ids);}catch{}
- if(out.value!==url)$("feedback").textContent="";out.value=url;renderBatches(query(),ids);renderNameLinks();
- const primary=primarySearch(d,selected,query()),open=$("open");
+ const plan=automaticPlan(d,selected,query()),primary=plan[0],open=$("open");activePlan=plan;
+ let url="";try{if(primary)url=plan.length===1?primary.url:shareBase()+encodePlan(d,sector.value,title.value,custom.value,selected);}catch{}
+ if(out.value!==url)$("feedback").textContent="";out.value=url;out.hidden=true;renderPlan(plan);
  $("copy").disabled=!url;
  if(primary){open.href=primary.url;open.removeAttribute("aria-disabled");open.removeAttribute("tabindex");}else{open.removeAttribute("href");open.setAttribute("aria-disabled","true");open.setAttribute("tabindex","-1");}
+ open.querySelector("span").textContent=plan.length>1?tr("Search LinkedIn · Batch 1","بحث لينكدإن · دفعة 1"):tr("Search LinkedIn","البحث على LinkedIn");
  $("global").disabled=!query();
- $("note").textContent=!selected.size?tr("Select at least one company.","اختر شركة واحدة على الأقل."):!primary?tr("Choose a job title.","اختر المسمى الوظيفي."):names?(primary.kind==="exact"?tr("Opens "+primary.covered+" exact companies directly on LinkedIn. "+primary.remaining+" name-only companies: see Search details below. Copy saves the full selection.","يفتح "+primary.covered+" شركة بالمعرف مباشرة. "+primary.remaining+" شركة بالاسم في التفاصيل أدناه. النسخ يحفظ الاختيار الكامل."):tr("Opens the first name search directly. "+primary.remaining+" more in Search details. Copy saves the full selection.","يفتح أول بحث بالاسم مباشرة. "+primary.remaining+" بحث إضافي في التفاصيل. النسخ يحفظ الاختيار الكامل.")):ids.length>25?tr("All selected IDs are included. Large-filter capacity is untested.","كل المعرفات المحددة مشمولة. سعة البحث الكبير لم تُختبر."):tr("Check Current Company filters and select Locations on LinkedIn.","راجع فلتر الشركات الحالية وحدد البلد من Locations داخل لينكدإن.");
-
+ $("note").textContent=!selected.size?tr("Select at least one company.","اختر شركة واحدة على الأقل."):!primary?tr("Choose a job title.","اختر المسمى الوظيفي."):plan.length>1?tr(selected.size+" companies across "+plan.length+" searches. Open batch 1, then the remaining links below. Name matches are approximate.",""+selected.size+" شركة موزعة على "+plan.length+" بحثًا. افتح الدفعة الأولى ثم الروابط المتبقية أدناه. البحث بالاسم تقريبي."):primary.kind==="name"?tr("Keyword search: verify employer on LinkedIn.","بحث بالاسم: تحقق من جهة العمل داخل لينكدإن."):tr("Check company filters and set your location on LinkedIn.","راجع فلتر الشركات وحدد الموقع داخل لينكدإن.");
  }
  function toggle(set,on){for(const id of set)on?selected.add(id):selected.delete(id);render();}
  function row(name,set,depth=0){const l=el("label");l.className="check";l.style.paddingInlineStart=(7+depth*16)+"px";const b=el("input");b.type="checkbox";let n=[...set].filter(x=>selected.has(x)).length;b.disabled=!set.size;b.checked=!!set.size&&n===set.size;b.indeterminate=n>0&&n<set.size;b.onchange=()=>toggle(set,b.checked);l.append(b,el("span",name));return l;}
@@ -50,7 +44,7 @@ function init(d){
  function reset(){selected=companySet(d,sector.value);filter.value="";render();}
  sector.onchange=reset;title.onchange=sync;custom.oninput=sync;filter.oninput=render;$("all").onclick=()=>{selected=companySet(d,sector.value);render();};$("none").onclick=()=>{selected.clear();render();};
  $("global").onclick=()=>{if(query())window.open(buildUrl(query(),[],true),"_blank","noopener,noreferrer");};
- $("copy").onclick=async()=>{if(!out.value)return;try{await navigator.clipboard.writeText(out.value);$("feedback").textContent=tr("Copied. Paste into your browser address bar.","تم النسخ. الصق الرابط في شريط عنوان المتصفح.");}catch{$("linkdetails").open=true;out.focus();out.select();let copied=false;try{copied=document.execCommand("copy");}catch{}$("feedback").textContent=copied?tr("Copied.","تم النسخ."):tr("Press Ctrl+C to copy the selected link.","اضغط Ctrl+C لنسخ الرابط المحدد.");}};function mountPicker(select, searchable){
+ $("copy").onclick=()=>{const p=activePlan[0];if(!p)return;let value=p.url;try{if(activePlan.length>1)value=shareBase()+encodePlan(d,sector.value,title.value,custom.value,selected);}catch{return;}copyText(value);};function mountPicker(select, searchable){
  const host=$("picker-"+select.id),trigger=el("button"),label=el("span"),chev=el("span"),panel=el("div"),list=el("div");
  trigger.type="button";trigger.className="select-trigger";trigger.setAttribute("aria-labelledby","label-"+select.id+" value-"+select.id);trigger.setAttribute("aria-haspopup","listbox");trigger.setAttribute("aria-expanded","false");trigger.setAttribute("aria-controls","list-"+select.id);label.className="selected-label";label.id="value-"+select.id;chev.className="chev";chev.setAttribute("aria-hidden","true");trigger.append(label,chev);panel.className="dropdown";panel.hidden=true;list.className="drop-list";list.id="list-"+select.id;list.setAttribute("role","listbox");list.setAttribute("aria-labelledby","label-"+select.id);
  let search=null;if(searchable){search=el("input");search.type="text";search.className="drop-search";search.placeholder="Search job titles…";search.setAttribute("aria-label","Search job titles");panel.append(search);}
@@ -65,8 +59,13 @@ function init(d){
  document.addEventListener("pointerdown",e=>{if(!host.contains(e.target))close();});select.addEventListener("change",update);refreshPickers.push(()=>{update();if(!panel.hidden)populate();});update();
 }
 mountPicker(title,true);mountPicker(sector,false);
+ const visits=$("visits-image"),fallback=$("visits-fallback");
+ if(location.protocol==="https:"&&location.hostname==="mostafayounes2940.github.io"){
+ visits.onload=()=>{visits.hidden=false;fallback.hidden=true;};visits.onerror=()=>{visits.hidden=true;fallback.hidden=false;fallback.textContent="—";};
+ visits.src="https://hits.sh/mostafayounes2940.github.io/linkedinsearchbuilder.svg?view=total&style=flat-square&label=Views&color=334155&labelColor=475569";
+ }
  for(const card of document.querySelectorAll(".stat,.builder,.how")){card.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"||e.pointerType==="pen")card.classList.add("motion-hover");});card.addEventListener("pointerleave",()=>card.classList.remove("motion-hover"));card.addEventListener("pointercancel",()=>card.classList.remove("motion-hover"));}
 const theme=$("theme");let mode="dark";try{mode=localStorage.getItem("lsb-theme")==="light"?"light":"dark";}catch{}function setTheme(){document.documentElement.dataset.theme=mode;theme.textContent=mode==="dark"?"☼":"☾";theme.setAttribute("aria-label",mode==="dark"?tr("Switch to light theme","التبديل للوضع الفاتح"):tr("Switch to dark theme","التبديل للوضع الداكن"));}theme.onclick=()=>{mode=mode==="dark"?"light":"dark";try{localStorage.setItem("lsb-theme",mode);}catch{}setTheme();};setTheme();
 function applyLanguage(){document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-en][data-ar]").forEach(e=>{e.textContent=lang==="ar"?e.dataset.ar:e.dataset.en;});$("language").textContent=tr("عربي","EN");$("language").setAttribute("aria-label",tr("Switch to Arabic","التبديل إلى الإنجليزية"));custom.placeholder=tr("Enter your job title","أدخل المسمى الوظيفي");custom.setAttribute("aria-label",custom.placeholder);filter.placeholder=tr("Filter company names","ابحث باسم الشركة");out.setAttribute("aria-label",tr("Generated search or share URL","رابط البحث أو المشاركة الناتج"));document.querySelector(".profile").setAttribute("aria-label",tr("Mostafa Younes on LinkedIn","حساب مصطفى يونس على لينكدإن"));$("feedback").textContent="";refreshPickers.forEach(fn=>fn());setTheme();render();}
- $("language").onclick=()=>{lang=lang==="en"?"ar":"en";try{localStorage.setItem("lsb-lang",lang);}catch{}applyLanguage();};reset();let restored=false;if(location.hash.startsWith(PLAN_PREFIX)){try{const p=decodePlan(d,location.hash);sector.value=p.sector;title.value=p.titleId;custom.value=p.custom;selected=p.selected;restored=true;}catch(e){$("plan-error").hidden=false;$("plan-error").textContent=tr("This saved search cannot be restored. Choose your role and sector again.","تعذر استعادة هذا البحث المحفوظ. اختر المسمى والقطاع من جديد.");selected.clear();}}applyLanguage();if(restored&&hasNames())$("name-search-panel").open=true;
+ $("language").onclick=()=>{lang=lang==="en"?"ar":"en";try{localStorage.setItem("lsb-lang",lang);}catch{}applyLanguage();};reset();let restored=false;if(location.hash.startsWith(PLAN_PREFIX)){try{const p=decodePlan(d,location.hash);sector.value=p.sector;title.value=p.titleId;custom.value=p.custom;selected=p.selected;restored=true;}catch(e){$("plan-error").hidden=false;$("plan-error").textContent=tr("This saved search cannot be restored. Choose your role and sector again.","تعذر استعادة هذا البحث المحفوظ. اختر المسمى والقطاع من جديد.");selected.clear();}}applyLanguage();if(restored&&activePlan.length>1)$("search-batches").open=true;
 }
