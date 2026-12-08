@@ -24,9 +24,9 @@ try{
   check(await page.locator('#runtime-error').isHidden(),'no initialization error');
   check(await page.locator('.builder').isVisible(),'builder visible');
   check(await page.locator('.builder').evaluate(e=>getComputedStyle(e).opacity)==='1','visible opacity');
-  check(await page.locator('#open').getAttribute('href').then(x=>x?.startsWith('https://www.linkedin.com/search/results/people/')),'direct LinkedIn URL');
-  check(await page.locator('#open').getAttribute('target')==='_blank','opens new tab');
-  check(await page.locator('#url').inputValue().then(x=>x.includes('#search=')),'mixed share URL');
+  check(await page.locator('.batch-open').first().getAttribute('href').then(x=>x?.startsWith('https://www.linkedin.com/search/results/people/')),'direct LinkedIn URL');
+  check(await page.locator('.batch-open').first().getAttribute('target')==='_blank','opens new tab');
+  check(await page.locator('.batch-copy').count()===await page.locator('.batch-open').count(),'paired buttons');
   check(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no horizontal overflow');
   await page.screenshot({path:'qa-screenshots/'+name+'-dark.png',fullPage:true});
   if(name==='desktop'){
@@ -47,13 +47,13 @@ try{
   check(await page.locator('#picker-sector .select-trigger').getAttribute('aria-expanded')==='true','dropdown open');
   await page.locator('#picker-sector .drop-option').filter({hasText:language==='ar'?'المقاولات الكهروميكانيكية':'MEP Contractors'}).first().click();
   check((await page.locator('#count').textContent()).includes('140'),'MEP count');
-  check(await page.locator('#open').getAttribute('href').then(x=>x?.includes('currentCompany=')),'native exact link');
-  await page.locator('#search-batches summary').click();
-  check(await page.locator('#batch-list a').count()===42,'MEP batch count');
+  check(await page.locator('.batch-open').first().getAttribute('href').then(x=>x?.includes('currentCompany=')),'native exact link');
+  check(await page.locator('#search-batches').isVisible(),'visible batch list');
+  check(await page.locator('#batch-list a').count()===26,'MEP batch count');
   check(await page.locator('.footer-row').count()===0,'no footer');
   check(await page.locator('#stat-visits').isVisible(),'visits card');
   check(await page.locator('#visits-image').isHidden(),'no external counter on local QA');
-  check(await page.locator('#open').getAttribute('href')===await page.locator('#batch-list a').first().getAttribute('href'),'primary is batch 1');
+  check(await page.locator('.batch-copy').count()===await page.locator('.batch-open').count(),'all rows paired');
   check(errors.length===0,'no page errors: '+errors.join(';'));
   await page.close();
  }

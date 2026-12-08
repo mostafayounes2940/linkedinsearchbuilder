@@ -36,7 +36,7 @@ function runExpansionTests(d,baseline){
 
 
 function nameSearches(d,selected,q,size=1){
- if(!Number.isSafeInteger(size)||size<1||size>3)throw Error("Invalid name batch size");
+ if(!Number.isSafeInteger(size)||size<1||size>5)throw Error("Invalid name batch size");
  if(typeof q!=="string"||!q.trim())return [];
  const names=d.companies.filter(c=>selected.has(c.id)&&c.searchMode==="NAME_KEYWORD"&&c.ids.length===0);
  const out=[];
@@ -118,8 +118,10 @@ function automaticPlan(d,selected,q){
  const exact=d.companies.filter(c=>selected.has(c.id)&&c.ids.length),out=[];
  let group=[],ids=new Set();
  const flush=()=>{if(group.length)out.push({kind:"exact",companies:group.map(c=>c.id),names:group.map(c=>c.name),url:buildUrl(q,[...ids])});group=[];ids=new Set();};
- for(const c of exact){const next=new Set([...ids,...c.ids]);if(group.length&&(next.size>25||buildUrl(q,[...next]).length>1800))flush();group.push(c);for(const id of c.ids)ids.add(id);}flush();
- for(const n of nameSearches(d,selected,q,3))out.push({kind:"name",...n});
+ for(const c of exact){const next=new Set([...ids,...c.ids]);if(group.length&&(next.size>27||buildUrl(q,[...next]).length>1800))flush();group.push(c);for(const id of c.ids)ids.add(id);}flush();
+ const titleOps=(q.replace(/"[^"]*"/g,'').match(/\b(?:AND|OR|NOT)\b/g)||[]).length;
+ const nameSize=Math.max(1,Math.min(5,5-titleOps));
+ for(const n of nameSearches(d,selected,q,nameSize))out.push({kind:"name",...n});
  return out;
 }
 function runAutomaticTests(d){
@@ -130,7 +132,7 @@ function runAutomaticTests(d){
  const q='"Estimation Manager" OR "Tender Manager"',plan=automaticPlan(d,sel,q),flat=plan.flatMap(x=>x.companies);
  ok(flat.length===sel.size&&new Set(flat).size===sel.size&&flat.every(id=>sel.has(id)),"lossless unique company coverage");
  ok(plan.every(p=>p.url.startsWith("https://www.linkedin.com/search/results/people/")),"native URLs");
- ok(plan.every(p=>p.kind==="name"?p.companies.length<=3&&!p.url.includes("currentCompany="):JSON.parse(decodeURIComponent(p.url.split("currentCompany=")[1])).length<=25),"bounded groups");
+ ok(plan.every(p=>p.kind==="name"?p.companies.length<=4&&!p.url.includes("currentCompany="):JSON.parse(decodeURIComponent(p.url.split("currentCompany=")[1])).length<=27),"bounded groups");
  const allIds=plan.filter(p=>p.kind==="exact").flatMap(p=>JSON.parse(decodeURIComponent(p.url.split("currentCompany=")[1])));
  ok(JSON.stringify([...new Set(allIds)].sort())===JSON.stringify(idsFor(d,sel).sort()),"all numeric IDs");
  ok(!plan.length||!idsFor(d,sel).length||plan[0].kind==="exact","exact first");
