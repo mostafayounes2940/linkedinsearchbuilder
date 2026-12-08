@@ -29,3 +29,6 @@ Owner approved visual reference: centered Comfortaa hero, branded header with re
 
 ## 2026-12-08 — v1.1.1
 Import all 466 source companies and 467 IDs; independently expand sector memberships with recorded URLs. Keep original identifiers and approved workspace. Public-safe projection, no raw evidence or contacts. 894 core assertions passed.
+
+## 2026-12-08 — v1.2.0
+Recover 19 distinct companies from nonproduction entity evidence and confirm UAE/activity scope from public sources. Add 21 memberships. Current totals 485 / 486 IDs / 521 memberships; 894 assertions passed. No live ID re-fetch or signed-in tests.

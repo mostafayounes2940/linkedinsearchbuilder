@@ -22,3 +22,6 @@ This repository is the shared project handoff, not an always-running agent. Futu
 
 ## Private HTML preview
 [Download index.html](index.html) and open locally. See [preview instructions](docs/PREVIEW.md). Always use the latest main version. Research preview only; no deployment.
+
+## Latest preview (v1.2.0)
+[Open live builder](https://mostafayounes2940.github.io/linkedinsearchbuilder/). 485 unique companies, 486 numeric IDs, 521 sector memberships; [audit](data/releases/v1.2.0/AUDIT.md). Earlier counts above are historical. This is a research preview, not comprehensive coverage. Approved design retained.

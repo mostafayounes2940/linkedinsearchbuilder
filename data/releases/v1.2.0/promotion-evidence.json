@@ -1,0 +1,315 @@
+[
+  {
+    "company": "co_31a32f6cf098735f",
+    "name": "Systemair",
+    "linkedin_id": "95842",
+    "linkedin_page": "https://www.linkedin.com/company/systemair",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "hvac",
+    "subs": [
+      "hvac__ahus_and_fahus",
+      "hvac__ventilation_fans",
+      "hvac__air_distribution"
+    ],
+    "source": "https://www.systemair.com/en-ae/products",
+    "note": "UAE product catalogue and Dubai/Abu Dhabi locations; ventilation, AHUs and air distribution.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_4343d77d2750fa8b",
+    "name": "SPX Cooling Tech, LLC",
+    "linkedin_id": "5764",
+    "linkedin_page": "https://www.linkedin.com/company/spx-cooling-technologies/",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "hvac",
+    "subs": [
+      "hvac__heat_exchangers",
+      "hvac__cooling_towers_and_dry_coolers"
+    ],
+    "source": "https://spxcooling.com/contact/",
+    "note": "Official Dubai office and cooling tower/heat exchanger product range.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_98e1b3b8ac2deeae",
+    "name": "Honeywell",
+    "linkedin_id": "1344",
+    "linkedin_page": "https://www.linkedin.com/company/honeywell",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "hvac",
+    "subs": [
+      "hvac__hvac_controls",
+      "hvac__bms"
+    ],
+    "source": "https://buildings.honeywell.com/ae/en/automation",
+    "note": "UAE building automation and controls; UAE careers page also lists building automation/HVAC roles.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_98e1b3b8ac2deeae",
+    "name": "Honeywell",
+    "linkedin_id": "1344",
+    "linkedin_page": "https://www.linkedin.com/company/honeywell",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "fire",
+    "subs": [
+      "fire__fire_alarm_systems",
+      "fire__fire_detection",
+      "fire__life_safety_systems"
+    ],
+    "source": "https://buildings.honeywell.com/ae/en/products",
+    "note": "UAE catalogue lists fire detection, alarm and safety products.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_3b33df2979ea9e00",
+    "name": "Baltimore Aircoil Company",
+    "linkedin_id": "26792",
+    "linkedin_page": "https://www.linkedin.com/company/baltimore-aircoil-company",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "hvac",
+    "subs": [
+      "hvac__cooling_towers_and_dry_coolers"
+    ],
+    "source": "https://www.aeconline.ae/baltimore-aircoil-gulf-fze/company.html",
+    "note": "Dubai regional operation and cooling tower portfolio corroborated by https://ae.linkedin.com/company/baltimore-aircoil-international-nv . Parent page ID retained; not a separate UAE subsidiary ID.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_e469b43154bbf97a",
+    "name": "FG Wilson",
+    "linkedin_id": "74020",
+    "linkedin_page": "https://www.linkedin.com/company/fg-wilson",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__generator_manufacturers"
+    ],
+    "source": "https://www.fgwilson.com/en_GB/company/casestudies/A_New_Glass_Tower_In_Dubai_Skyline.html",
+    "note": "Official Dubai project: generator sets support Mashreq HQ data centre and critical loads.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_517d0606d8b96772",
+    "name": "Exyte",
+    "linkedin_id": "11805291",
+    "linkedin_page": "https://www.linkedin.com/company/exyte-group",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__mission_critical_construction_companies",
+      "data_centers__specialist_data_center_builders"
+    ],
+    "source": "https://www.exyte.net/Locations/United-Arab-Emirates",
+    "note": "Abu Dhabi office and UAE market explicitly includes data centres; design/build capabilities at https://www.exyte.net/Markets/Data-Centers . No claim of specific completed UAE DC project.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_14f90f43dd4ac38c",
+    "name": "Siemon",
+    "linkedin_id": "24166",
+    "linkedin_page": "https://www.linkedin.com/company/the-siemon-company",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__structured_cabling",
+      "data_centers__fiber_optics"
+    ],
+    "source": "https://www.siemon.com/en/environments/data-centers/",
+    "note": "Data centre structured cabling and fiber solutions; Dubai office at https://www.siemon.com/en/about-us/our-company/worldwide-offices/ .",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_f537ac956d7cd091",
+    "name": "Reichle & De-Massari (R&M)",
+    "linkedin_id": "955822",
+    "linkedin_page": "https://www.linkedin.com/company/reichle-&-de-massari",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__structured_cabling",
+      "data_centers__fiber_optics",
+      "data_centers__server_racks"
+    ],
+    "source": "https://www.rdm.com/",
+    "note": "Data centre networking/cabinets and optical connectivity; UAE office at https://www.rdm.com/contact/ .",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_c9cf694229a3e192",
+    "name": "CommScope",
+    "linkedin_id": "163163",
+    "linkedin_page": "https://www.linkedin.com/company/commscope",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__structured_cabling",
+      "data_centers__fiber_optics"
+    ],
+    "source": "https://www.commscope.com/contact-us/customer-service-data-center/",
+    "note": "Dubai-based regional data centre support plus fiber/structured cabling solutions at https://www.commscope.com/solutions/data-center/ .",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_c4a71152c4020ad1",
+    "name": "Corning",
+    "linkedin_id": "3678",
+    "linkedin_page": "https://www.linkedin.com/company/corning-incorporated",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__fiber_optics"
+    ],
+    "source": "https://www.corning.com/optical-communications/emea/en/home/support.html",
+    "note": "Optical communications support explicitly includes data centres; Dubai optical communications office at https://view.ceros.com/corning/492872-corning-locations .",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_93ccfe085f672584",
+    "name": "Supermicro",
+    "linkedin_id": "24985",
+    "linkedin_page": "https://www.linkedin.com/company/supermicro",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__modular_data_center_providers",
+      "data_centers__it_hardware"
+    ],
+    "source": "https://www.wam.ae/en/article/byxoeei-ehc-investment-supermicro-develop-sovereign",
+    "note": "UAE official news agency documents February 2026 partnership for modular AI data centres using Supermicro technology.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_3425176042dff502",
+    "name": "CNS Middle East",
+    "linkedin_id": "38813",
+    "linkedin_page": "https://www.linkedin.com/company/computer-network-systems",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__network_infrastructure"
+    ],
+    "source": "https://ae.linkedin.com/jobs/view/senior-network-and-security-engineer-at-cns-middle-east-4476407140",
+    "note": "Employer vacancy explicitly describes designing and delivering data centre projects across the UAE.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_ce5ca13d5dd2d759",
+    "name": "AYKA Facility and Property Management",
+    "linkedin_id": "105095558",
+    "linkedin_page": "https://www.linkedin.com/company/facility-and-property-management",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "fm",
+    "subs": [
+      "fm__integrated_facilities_management",
+      "fm__hard_fm",
+      "fm__soft_fm",
+      "fm__property_and_asset_management"
+    ],
+    "source": "https://www.ayka.ae/projects",
+    "note": "Official Dubai integrated facility and property management projects; hard/soft services.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_27d174c53635414f",
+    "name": "Serve Point Energy Technical Services",
+    "linkedin_id": "96504872",
+    "linkedin_page": "https://www.linkedin.com/company/serve-point-energy-technical-services",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "mep",
+    "subs": [
+      "mep__testing_and_commissioning_contractors"
+    ],
+    "source": "https://www.servepoint.org/",
+    "note": "Dubai HVAC testing and commissioning services; matching legal entity listed at https://www.mazyoon.ae/en/directory/serve-point-energy-technical-services-l-l-c . Not promoted to DC.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_1de946892346d4fc",
+    "name": "Danway LLC",
+    "linkedin_id": "114632",
+    "linkedin_page": "https://www.linkedin.com/company/danway",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "hvac",
+    "subs": [
+      "hvac__pumps",
+      "hvac__hvac_service_and_maintenance_companies"
+    ],
+    "source": "https://danwaygroup.com/companies/danway-llc/",
+    "note": "Official UAE mechanical division provides pump sets and HVAC/chiller retrofit and after-sales services.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_1de946892346d4fc",
+    "name": "Danway LLC",
+    "linkedin_id": "114632",
+    "linkedin_page": "https://www.linkedin.com/company/danway",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "plumbing",
+    "subs": [
+      "plumbing__water_pumps_and_booster_systems",
+      "plumbing__water_heaters",
+      "plumbing__water_treatment"
+    ],
+    "source": "https://danwaygroup.com/companies/danway-llc/",
+    "note": "UAE pumps, solar water heaters and water treatment. Not conflated with separate Danway EME contracting entity.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_295f5d8e257b5041",
+    "name": "Rehlko",
+    "linkedin_id": "100930255",
+    "linkedin_page": "https://www.linkedin.com/company/rehlko",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__generator_manufacturers"
+    ],
+    "source": "https://www.powersystems.rehlko.com/emea/home",
+    "note": "Official EMEA generator and data centre business lists Dubai representative office.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_b73d2fbfa362a2c3",
+    "name": "Panduit",
+    "linkedin_id": "165394",
+    "linkedin_page": "https://www.linkedin.com/company/panduit",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__structured_cabling"
+    ],
+    "source": "https://www.asadria.com/en/interview-jens-holzhammer-managing-director-emea-panduit/",
+    "note": "EMEA managing director confirms Dubai setup and DC infrastructure business; UAE integrator https://admcits.ae/Panduit.php corroborates Panduit-powered DC solutions.",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_b146a4ec092be023",
+    "name": "CAREL",
+    "linkedin_id": "41931",
+    "linkedin_page": "https://www.linkedin.com/company/carel",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "hvac",
+    "subs": [
+      "hvac__hvac_controls",
+      "hvac__refrigeration"
+    ],
+    "source": "https://corporate.carel.com/about-us",
+    "note": "Official HVAC/R controls and refrigeration portfolio; Dubai office corroborated by https://dubaidirectory.com/companies/carel-middle-east.html .",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_86941779b6d24b51",
+    "name": "Tata Communications",
+    "linkedin_id": "4085",
+    "linkedin_page": "https://www.linkedin.com/company/tata-communication",
+    "id_provenance": "Manus v1.1.0 nonproduction entity record, exact numeric observation in original evidence (locally reviewed), not re-fetched live",
+    "category": "data_centers",
+    "subs": [
+      "data_centers__enterprise_cloud_companies"
+    ],
+    "source": "https://www.tatacommunications.com/cloud",
+    "note": "Enterprise cloud/data centre service; Dubai registered affiliate provides cloud and data centre services per https://overit.ae/company/tc-middle-east-technology-services-l-l-c . Parent page ID; not a local subsidiary page.",
+    "checked": "2026-12-08"
+  }
+]

@@ -25,3 +25,6 @@ Owner approved visual reference: centered Comfortaa hero, branded header with re
 
 
 Current data: v1.1.1 sanitized frontend projection. Read data/releases/v1.1.1/AUDIT.md. UI unchanged. Raw archive remains offline.
+
+
+Latest v1.2.0 preview uses 485 companies and 521 memberships; see data/releases/v1.2.0/AUDIT.md. No further Manus request required; independently maintain verification backlog. No UI change.

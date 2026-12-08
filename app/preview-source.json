@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "source": "data/releases/v1.1.1/frontend.json",
+  "source": "data/releases/v1.2.0/frontend.json",
+  "version": "1.2.0",
   "format": "frontend_projection",
   "status": "research-preview"
 }
