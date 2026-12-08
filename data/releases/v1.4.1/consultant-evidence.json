@@ -1,0 +1,258 @@
+[
+  {
+    "company": "co_442da67fbb0a44fe",
+    "name": "Arup",
+    "sector": "consultants",
+    "source": "https://moiat.gov.ae/en/open-data/national-icv?icvpage=51&icvsupplierscategory=&icvsupplierscompany=",
+    "status": "EXISTING_ID_NEW_MEMBERSHIP",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_4dc034ae27a758ad",
+    "name": "Arcadis",
+    "sector": "consultants",
+    "source": "https://www.arcadis.com/en-gb/office-locations",
+    "status": "EXISTING_ID_NEW_MEMBERSHIP",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_02e875448ff8353b",
+    "name": "Meinhardt Group",
+    "sector": "consultants",
+    "source": "https://meinhardtgroup.com/offices/middle-east-africa/",
+    "status": "EXISTING_ID_NEW_MEMBERSHIP",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_062589229b43ebc1",
+    "name": "Linesight",
+    "sector": "consultants",
+    "source": "https://www.linesight.com/careers/jobs/all-regions/united-arab-emirates/dubai/",
+    "status": "EXISTING_ID_NEW_MEMBERSHIP",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_8f576e95966f49f2",
+    "name": "Rider Levett Bucknall",
+    "sector": "consultants",
+    "source": "https://www.rlb.com/middle-east/about/",
+    "status": "EXISTING_ID_NEW_MEMBERSHIP",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_86d25a550282e864",
+    "name": "BG&E Part of SYSTRA",
+    "sector": "consultants",
+    "source": "https://bgeeng.com/location/middle-east/",
+    "status": "EXISTING_ID_NEW_MEMBERSHIP",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_b5e638ac06aea6bf",
+    "name": "RW Armstrong",
+    "sector": "consultants",
+    "source": "https://www.rwa.com/",
+    "status": "EXISTING_ID_NEW_MEMBERSHIP",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "co_6f13a60fc24dbfed",
+    "name": "Syska Hennessy Group",
+    "sector": "consultants",
+    "source": "https://www.protenders.com/companies/syska-hennessy-group-mena-fz-llc",
+    "status": "EXISTING_ID_NEW_MEMBERSHIP",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_sshdesign",
+    "name": "SSH Design",
+    "sector": "consultants",
+    "source": "https://www.sshic.com/vacancies/design-manager-buildings-uae/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_parsons",
+    "name": "Parsons",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_egis",
+    "name": "Egis",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_ramboll",
+    "name": "Ramboll",
+    "sector": "consultants",
+    "source": "https://www.ramboll.com/en-us/contact-us/united-arab-emirates",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_burohappold",
+    "name": "Buro Happold",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_zutari",
+    "name": "Zutari",
+    "sector": "consultants",
+    "source": "https://www.zutari.com/location/dubai/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_arifandbintoak",
+    "name": "Arif & Bintoak",
+    "sector": "consultants",
+    "source": "https://www.artoak.com/",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_adnansaffarinioffice",
+    "name": "Adnan Saffarini Office",
+    "sector": "consultants",
+    "source": "https://saffarinidxb.com/en/ContactUs.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_dmfengineering",
+    "name": "DMF Engineering",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_infracadengineeringservices",
+    "name": "Infra CAD Engineering Services",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_otakinternationalengineeringconsultancy",
+    "name": "OTAK International Engineering Consultancy",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_transpogroup",
+    "name": "Transpo Group",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_trubluroadandtrafficengineeringservices",
+    "name": "Trublu Road & Traffic Engineering Services",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_visionnineconsultancy",
+    "name": "Vision Nine Consultancy",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_alburjengineeringconsultants",
+    "name": "Al Burj Engineering Consultants",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_aqlehengineeringconsultant",
+    "name": "Aqleh Engineering Consultant",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_criengineeringconsultants",
+    "name": "CRI Engineering Consultants",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_jouzy",
+    "name": "Jouzy",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_trafquest",
+    "name": "Trafquest",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_cdmsmith",
+    "name": "CDM Smith",
+    "sector": "consultants",
+    "source": "https://tes.rta.ae/TES/WebPages/Common/InformationalLinks/Consultants.aspx",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_architectureandplanninggroup",
+    "name": "Architecture & Planning Group",
+    "sector": "consultants",
+    "source": "https://dcca.my.salesforce-sites.com/ActiveConsultantContractor",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_albarajeelengineeringconsultants",
+    "name": "Al Barajeel Engineering Consultants",
+    "sector": "consultants",
+    "source": "https://dcca.my.salesforce-sites.com/ActiveConsultantContractor",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_emiratesengineerconsultingengineering",
+    "name": "Emirates Engineer Consulting Engineering",
+    "sector": "consultants",
+    "source": "https://dcca.my.salesforce-sites.com/ActiveConsultantContractor",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  },
+  {
+    "company": "nm_deltaengineeringconsultants",
+    "name": "Delta Engineering Consultants",
+    "sector": "consultants",
+    "source": "https://dcca.my.salesforce-sites.com/ActiveConsultantContractor",
+    "status": "DIRECTORY_LISTED_ID_UNCONFIRMED",
+    "checked": "2026-12-08"
+  }
+]
