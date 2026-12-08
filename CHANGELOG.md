@@ -15,3 +15,6 @@ Standalone HTML, reusable source, versioned data manifest and build/test scripts
 
 ## 2026-12-08 — ESTITONIC-inspired interface
 Comfortaa/Zain, dark cyan/blue visual system, light theme, responsive custom pickers, profile link with temporary initials. Preserve exact dataset and URL core. Browser visual testing pending.
+
+## 2026-12-08 — compact bilingual UI
+Unified width, reduced vertical spacing, removed Free Professional Tools, added owner-provided cropped avatar and LinkedIn brand mark, English/Arabic switch, RTL, four-step guide. No data or URL core changes. 888 core assertions passed; UI syntax parsed.

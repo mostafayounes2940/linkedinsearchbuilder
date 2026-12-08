@@ -35,3 +35,6 @@ Receive Manus v1.1.0 ZIP; archive v1.0.0 and v1.1.0 intact; validate schemas and
 
 ## Private preview
 Owner requested a standalone HTML preview while research continues. index.html now generated from v1.0.0, not an approved public release. 888 core assertions executed; browser UI and signed-in search tests pending. See docs/PREVIEW.md.
+
+## Public preview UI
+GitHub Pages enabled by owner. Compact bilingual redesign committed; research v1.0.0 remains incomplete. No change to verification counts. Browser and profile destination validation outstanding.
