@@ -32,3 +32,6 @@ Import all 466 source companies and 467 IDs; independently expand sector members
 
 ## 2026-12-08 — v1.2.0
 Recover 19 distinct companies from nonproduction entity evidence and confirm UAE/activity scope from public sources. Add 21 memberships. Current totals 485 / 486 IDs / 521 memberships; 894 assertions passed. No live ID re-fetch or signed-in tests.
+
+## 2026-12-08 — v1.3.0 expansion branch
+18 evidenced sector additions, optional manual lossless batch links, unchanged company IDs and taxonomy; no new numeric IDs. See release audit. Main unchanged pending review.

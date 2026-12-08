@@ -13,4 +13,25 @@ function buildUrl(q,ids,global=false){if(typeof q!=="string"||!q.trim())throw Er
 function runTests(d){let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};const parse=u=>Object.fromEntries(u.split("?")[1].split("&").map(x=>{let i=x.indexOf("=");return [x.slice(0,i),decodeURIComponent(x.slice(i+1))];}));const q='"Estimation Manager"';const companies=new Set(d.companies.map(c=>c.id)), cats=new Set(d.categories.map(c=>c.id)), subs=new Map(d.subs.map(s=>[s.id,s]));ok(cats.size===11,"11 sectors");ok(companies.size===d.companies.length,"unique companies");ok(new Set(d.titles.map(t=>t.id)).size===d.titles.length,"unique titles");ok(d.memberships.every(m=>companies.has(m.company)&&cats.has(m.category)&&m.subs.every(s=>subs.get(s)?.category===m.category)),"membership integrity");ok(d.subs.every(s=>!s.parent||subs.get(s.parent)?.category===s.category),"hierarchy");
  for(const c of d.categories){const all=companySet(d,c.id),ids=idsFor(d,all);ok(ids.length===new Set(ids).size,"unique IDs");if(ids.length){const p=parse(buildUrl(q,ids));ok(p.keywords===q,"title");ok(JSON.stringify(JSON.parse(p.currentCompany))===JSON.stringify(ids),"all selected IDs retained");ok(!("geoUrn" in p),"no location");const one=[...all][0];all.delete(one);ok(!all.has(one),"deselect");if(all.size)ok(JSON.stringify(JSON.parse(parse(buildUrl(q,idsFor(d,all))).currentCompany))===JSON.stringify(idsFor(d,all)),"subset");}for(const s of d.subs.filter(s=>s.category===c.id)){const set=companySet(d,c.id),g=companySet(d,c.id,s.id);ok([...g].every(x=>set.has(x)),"subcategory subset");for(const x of g)set.delete(x);ok([...g].every(x=>!set.has(x)),"group deselect");for(const x of g)set.add(x);ok(set.size===companySet(d,c.id).size,"group restore");}}
  ok(!("currentCompany" in parse(buildUrl(q,[],true))),"global explicit");ok(JSON.parse(parse(buildUrl(q,["123","123","456"])).currentCompany).length===2,"dedup");ok(parse(buildUrl('"مدير & Engineer" OR "Bid Manager"',['123'])).keywords==='"مدير & Engineer" OR "Bid Manager"',"encoding");let rejected=0;for(const [q,ids] of [["",["1"]],["x",[]],["x",["bad"]]])try{buildUrl(q,ids)}catch{rejected++;}ok(rejected===3,"invalid input");return n;}
-export {project,companySet,idsFor,buildUrl,runTests};
+
+function buildBatches(q,ids,size=25){
+ if(!Number.isSafeInteger(size)||size<1)throw Error("Invalid batch size");
+ buildUrl(q,ids);
+ const unique=[...new Set(ids)],out=[];
+ for(let i=0;i<unique.length;i+=size)out.push({ids:unique.slice(i,i+size),url:buildUrl(q,unique.slice(i,i+size))});
+ return out;
+}
+function runExpansionTests(d,baseline){
+ let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};const q='"Estimation Manager"';
+ ok(JSON.stringify(d.titles)===JSON.stringify(baseline.titles),"titles unchanged");
+ ok(JSON.stringify(d.categories)===JSON.stringify(baseline.categories),"sectors unchanged");
+ ok(JSON.stringify(d.subs)===JSON.stringify(baseline.subs),"taxonomy unchanged");
+ for(const c of baseline.companies)ok(JSON.stringify(d.companies.find(x=>x.id===c.id))===JSON.stringify(c),"company preserved");
+ for(const m of baseline.memberships){const a=d.memberships.find(x=>x.company===m.company&&x.category===m.category);ok(a&&m.subs.every(s=>a.subs.includes(s)),"membership preserved");}
+ ok(new Set(d.memberships.map(m=>m.company+"|"+m.category)).size===d.memberships.length,"unique memberships");
+ for(const size of [10,25,50,75,100,150,200,250]){const ids=Array.from({length:251},(_,i)=>String(i+1));const b=buildBatches(q,[...ids,ids[0]],size);ok(JSON.stringify(b.flatMap(x=>x.ids))===JSON.stringify(ids),"lossless batches");ok(b.every(x=>x.ids.length<=size&&x.url===buildUrl(q,x.ids)),"batch URLs");}
+ for(const c of d.categories){const ids=idsFor(d,companySet(d,c.id));if(!ids.length)continue;const batches=buildBatches(q,ids,25);ok(JSON.stringify(batches.flatMap(x=>x.ids))===JSON.stringify(ids),"sector batches");ok(batches.every(b=>JSON.stringify(JSON.parse(decodeURIComponent(b.url.split("&currentCompany=")[1])))===JSON.stringify(b.ids)),"roundtrip");}
+ return n;
+}
+
+export {project,companySet,idsFor,buildUrl,runTests,buildBatches,runExpansionTests};

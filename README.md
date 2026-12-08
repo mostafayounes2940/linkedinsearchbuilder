@@ -25,3 +25,6 @@ This repository is the shared project handoff, not an always-running agent. Futu
 
 ## Latest preview (v1.2.0)
 [Open live builder](https://mostafayounes2940.github.io/linkedinsearchbuilder/). 485 unique companies, 486 numeric IDs, 521 sector memberships; [audit](data/releases/v1.2.0/AUDIT.md). Earlier counts above are historical. This is a research preview, not comprehensive coverage. Approved design retained.
+
+## v1.3.0 expansion branch
+18 additional evidenced sector memberships and optional manual lossless search batches. See [audit](data/releases/v1.3.0/AUDIT.md). No new unique IDs; authenticated validation outstanding. Main remains unchanged until reviewed.
