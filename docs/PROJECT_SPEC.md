@@ -1,0 +1,46 @@
+# Product specification and decision record
+
+## Purpose
+A free, independent professional networking utility for engineers and job seekers. Future host: Mostafa Younes's personal professional website (mostafa-younes.com was the intended name; confirm actual deployment domain before integration). Not ESTITONIC. Initial market UAE; data model allows future countries. Not affiliated with LinkedIn.
+
+## Accepted UX
+Responsive clean card, desktop and mobile. Main selectors: Job Title (predefined groups, exact titles and custom title) and Target Sector. Display selected company count. Select all eligible companies automatically. Expand sector subcategories and individually select/deselect companies; one canonical company selection shared across overlapping subcategories. Select all/clear all optional. One Copy Search Link and one Search LinkedIn button for the selected sector. Keep controls compact. User signs in to LinkedIn separately, pastes URL into browser address bar (not search text box) or clicks Search LinkedIn, then chooses Locations inside LinkedIn. Global title-only search can be optional; it is not a sector-specific company directory and does not automatically apply industry. No country selector, no required configuration, no automated connections.
+
+## Search decision
+Long company-name Boolean strings repeatedly failed. A direct People Search URL using numeric IDs succeeded on the owner's account, first with 15 and then 27 company/group labels (some mapped to multiple IDs). This is evidence of a working approach, not proof every ID was correct or of unlimited filter capacity.
+
+    https://www.linkedin.com/search/results/people/?keywords=%22Estimation%20Manager%22&currentCompany=%5B%22110553%22%2C%22163334%22%5D
+
+Generate: base + encodeURIComponent(jobTitleQuery) + '&currentCompany=' + encodeURIComponent(JSON.stringify(uniqueCompanyIds)). IDs are numeric strings, deduplicated. Quote exact titles, keep grouped Boolean title queries short. Keyword matching is not a verified native current-title or seniority filter. No geoUrn parameter. Explicit global search omits currentCompany; empty company selection must not silently become global.
+
+One sector = one full selection URL preferred. Test 10/25/50/75/100/150/200/250+ IDs, redirects, retained filters and actual results while signed in. 25 IDs/1800 characters are Manus precautionary fallback defaults, not known LinkedIn limits. If necessary, use transparent lossless batches, never silently discard IDs.
+
+## Required sectors and initial research targets
+| Sector | Target memberships |
+|---|---:|
+| Developers & Malls | 150+ |
+| Main & General Contractors | 250+ |
+| MEP Contractors | 250+ |
+| Data Centers & Mission Critical | 150+ |
+| Consultants & Project Management | 150+ |
+| HVAC Manufacturers & Suppliers | 150+ |
+| Plumbing Manufacturers & Suppliers | 150+ |
+| Fire Fighting & Fire Protection | 100+ |
+| Facilities Management | 150+ |
+| District Cooling & Energy | 60+ |
+| Oil & Gas / EPC Contractors | 150+ |
+
+1,710 target memberships before deduplication, not a census. Goal 1,000+ unique verified companies (prefer 1,500–2,000 if evidence permits). Research all seven emirates, local SMEs and international companies with evidence of UAE relevance. Other sectors may be proposed but not replace mandatory 11.
+
+Data Centers is one independent sector with 13 parent groups: owners/developers/operators; hyperscalers/cloud; main contractors/design-build; MEP/critical infrastructure; engineering/design consultants; PMC/cost/controls; cooling/mechanical; electrical/UPS/power; generators/backup power; testing/commissioning/certification; BMS/EPMS/DCIM; IT/physical infrastructure; critical operations and maintenance. Detailed subcategories under these groups; require evidence of DC activity, not generic competence.
+
+## Data architecture
+Static frontend-ready JSON; no backend necessary for initial scope. One master canonical company identity; separate LinkedIn entity/page records, sector/subcategory memberships, evidence, country markets, job titles, version manifest. Store raw research and pending candidates separately; production gate requires identity, numeric ID, UAE relevance and membership evidence. Multi-ID parent/affiliate relations require individual validation. Preserve sources and last-verified dates. Do not equate page IDs with legal companies. Cross-sector duplicates share verified IDs only where company identity and sector evidence match.
+
+## Release gates
+1. Preserve and ingest original research release.
+2. Audit and improve data; reconcile historic prototype leads and close verification backlog.
+3. Test static URL logic and signed-in actual behavior with owner.
+4. Build and test standalone card against approved dataset.
+5. Integrate with personal site design only after owner approval.
+6. Public launch with accurate coverage statement and instructions.

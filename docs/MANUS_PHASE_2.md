@@ -1,0 +1,15 @@
+# Manus Phase 2 — continuation and acceptance criteria
+
+Continue the v1.0.0 database, do not start over. Preserve architecture, evidence, taxonomy, IDs and job titles. Owner is Mostafa Younes; personal website integration out of scope. Deliver a versioned v1.1.0 ZIP and frontend-ready production JSON, updated master, XLSX, CSVs, schemas, research sources/evidence, reports, changelog and integration guide.
+
+1. Close pending, partial and ambiguous queue (reported 1,150 PENDING_ID, 63 partial, 32 ambiguous; verify actual status counts). Use alternative legitimate evidence sources where permitted, no bypass. Trace correct LinkedIn page and numeric ID to identity, UAE presence and sector. Status separately for identity, ID, market, membership, static URL and signed-in testing.
+2. Resolve cross-sector identity and additional ID binding; inspect ALEMCO and other overlap cases, canonical IDs, aliases, subsidiaries and verified memberships. Preserve historical mappings. Never auto-promote unsupported memberships.
+3. Reconcile previous prototype leads (research/historical_id_leads.tsv). For every lead: confirmed match, corrected ID, already present, wrong entity, historical entity or unresolved. Evidence mandatory; old data is not truth.
+4. Extend research across all 11 sectors and seven emirates. Focus on weak developers/malls, main/MEP, plumbing, FM and oil & gas; fill gaps in DC ecosystem and others. Use official regulators, contractor and consultancy registers, official company sites/project portfolios, trade events and credible publications. Include SMEs, regional affiliates, distributors and relevant local specialists. Do not inflate counts. Target >=1,000 unique verified companies if legitimate sources permit; 1,500–2,000 preferred.
+5. Preserve exact title keywords, Current Company IDs, no country parameter and one full-sector URL preferred. Test 10–250+ IDs. Distinguish URL encoding, browser opening, retained filters and signed-in results. If unavailable, deliver links for owner validation. Lossless batching only as necessary; defaults precautionary, not platform guarantees.
+6. Validate JSON/schema, unique keys, numeric IDs, evidence links, FK references, company identity, market relevance, category membership, overlaps, parent/subsidiary, duplicates, exclusions, regression against prior version, consistent cross-format counts and complete URL round trip.
+7. Deliver before/after counts per sector, new discoveries, resolved backlog, merged identities, verified IDs, prior lead outcomes, membership changes, unresolved blockers, search test status, detailed gap/coverage reports. Do not treat a larger pending list as completion.
+
+No intermediate approval required for research, but no site implementation/deployment. Do maximum feasible permitted work, document record-level blockers honestly, and deliver one auditable release package. Original requirements are summarized in PROJECT_SPEC.md; retain 13 Data Center parent groups. Preserve simple future UI.
+
+Proposed output: UAE_LINKEDIN_SEARCH_DATABASE_V1.1.0_FINAL.zip.

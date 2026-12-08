@@ -1,0 +1,1 @@
+Follow AGENTS.md at the repository root. Read docs/PROJECT_SPEC.md and docs/STATUS.md before changes. Preserve verified Current Company URL behavior and evidence gates. No website publication, credentials, outreach automation or unsupported verification claims.
