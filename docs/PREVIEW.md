@@ -28,3 +28,6 @@ Current data: v1.1.1 sanitized frontend projection. Read data/releases/v1.1.1/AU
 
 
 Latest v1.2.0 preview uses 485 companies and 521 memberships; see data/releases/v1.2.0/AUDIT.md. No further Manus request required; independently maintain verification backlog. No UI change.
+
+## UI v1.6.0 — approved Floating Card design system
+Owner selected Floating Card: stats lift 8px, main cards 5px, 280ms easing with neutral natural shadows, no glow and no nested movement. Buttons 180ms hover/press and external arrow movement, dropdown 220ms slide/fade and aligned arrow, checkbox feedback 150ms, details entrance 250ms, theme colors 250ms, staggered entrance 350ms using independent translate property, reduced-motion override. Shared 1160px grid, refined hierarchy/spacing and flat aligned footer, mobile and RTL rules retained. Data v1.4.1 and search core untouched. 4587 JS assertions executed; generated data equality, UI syntax and DOM references checked. Visual browser tests and signed-in LinkedIn tests not executed.
