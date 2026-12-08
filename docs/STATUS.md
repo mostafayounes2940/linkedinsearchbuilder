@@ -103,3 +103,6 @@ Primary actions cover every selected company: exact-only opens/copies native Lin
 
 ## UI v1.5.1 — card motion
 Add desktop hover lift (stats 5px, workspace 3px), subtle entrance motion and button lift, with reduced-motion override and no movement while builder dropdown is expanded. No dataset, search core or company categorization change. 2,649 core assertions re-executed; generated HTML data equality and UI syntax checked. Visual browser test not performed.
+
+## UI v1.5.2 / data v1.4.1 — consultant gaps and motion-only hover
+Consultants expanded 70 to 102; 8 inherited exact-ID cross-sector memberships and 24 new sourced names without IDs. 868 total company records. SSH Design, Parsons, Egis, Ramboll and other entries added; Aurecon Middle East acquired by Zutari in 2020, existing Aurecon DC record preserved but not promoted to consultants. Unclear spoken name Crane not guessed. Existing v1.4.0 shared plans restore original selections. Card hover only lifts and returns; no colored border or shadow changes. 4443 JS assertions executed, generated HTML data equality and UI syntax checked. No authenticated LinkedIn/browser visual validation.
