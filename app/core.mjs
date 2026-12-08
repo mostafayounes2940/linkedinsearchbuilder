@@ -89,4 +89,27 @@ function runConsultantTests(d,baseline){
  return n;
 }
 
-export {project,companySet,idsFor,buildUrl,runTests,buildBatches,runExpansionTests,nameSearches,runNameTests,encodePlan,decodePlan,runPlanTests,runConsultantTests};
+
+function primarySearch(d,selected,q){
+ if(typeof q!=="string"||!q.trim()||!selected.size)return null;
+ const ids=idsFor(d,selected),names=nameSearches(d,selected,q,1);
+ if(ids.length)return {url:buildUrl(q,ids),kind:"exact",covered:d.companies.filter(c=>selected.has(c.id)&&c.ids.length).length,remaining:names.length};
+ if(names.length)return {url:names[0].url,kind:"name",covered:1,remaining:names.length-1};
+ return null;
+}
+function runPrimaryTests(d){
+ let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};const q='"Estimation Manager"';
+ for(const cat of d.categories){
+ const all=companySet(d,cat.id),exact=new Set(d.companies.filter(c=>all.has(c.id)&&c.ids.length).map(c=>c.id)),names=new Set(d.companies.filter(c=>all.has(c.id)&&c.searchMode==="NAME_KEYWORD").map(c=>c.id));
+ for(const sel of [all,exact,names,new Set([...names].slice(0,1)),new Set()]){
+ const p=primarySearch(d,sel,q),ids=idsFor(d,sel),nl=nameSearches(d,sel,q);
+ if(!sel.size){ok(p===null,"empty selection");continue;}
+ ok(p.url.startsWith("https://www.linkedin.com/search/results/people/"),"native destination");
+ ok(p.covered+p.remaining===sel.size,"coverage accounting");
+ if(ids.length)ok(p.url===buildUrl(q,ids)&&p.kind==="exact"&&p.remaining===nl.length,"exact route");
+ else ok(p.url===nl[0].url&&p.kind==="name"&&p.remaining===nl.length-1,"first name route");
+ }
+ }ok(primarySearch(d,companySet(d,d.categories[0].id),"")===null,"empty title");return n;
+}
+
+export {project,companySet,idsFor,buildUrl,runTests,buildBatches,runExpansionTests,nameSearches,runNameTests,encodePlan,decodePlan,runPlanTests,runConsultantTests,primarySearch,runPrimaryTests};
